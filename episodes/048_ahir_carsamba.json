@@ -1,0 +1,66 @@
+{
+  "id": "048",
+  "slug": "ahir_carsamba",
+  "title": "Son Çarşamba",
+  "seed": 93404,
+  "kanca_yazi": "Yılın hangi günü 320 bin bela iner?",
+  "scenes": [
+    {
+      "text": "Yılda bir gün gökten 320 bin bela iner mi? Anlatılana göre o gün belli: Safer'in son çarşambası.",
+      "prompt": "A dark sky over an Anatolian town at dusk, countless faint streaks falling from heavy clouds, a crescent-topped minaret silhouette",
+      "yer": "Anadolu, Türkiye · Safer ayı",
+      "sis": 0.3
+    },
+    {
+      "text": "Safer, Hicri takvimin ikinci ayı. Asırlardır uğursuz ay diye anılır.",
+      "prompt": "An old paper calendar with crescent moon phases drawn on it, lying on a wooden table by candle light, no readable text",
+      "sicak": true
+    },
+    {
+      "text": "TDV İslâm Ansiklopedisi'ne göre bu ayda kurulan evliliğin yürümeyeceği, başlanan işin kötü biteceği inancı yüzyıllarca sürdü.",
+      "prompt": "A village wedding procession seen from far behind on a dusty road, heavy grey clouds gathering above",
+      "sis": 0.25
+    },
+    {
+      "text": "Anlatılana göre en korkulan, ayın son çarşambasıdır. O gece bir yıllık belanın gökten indiğine inanılır.",
+      "prompt": "A night sky with an ominous glow behind clouds over flat roofs of an old town, everything silent",
+      "sis": 0.35
+    },
+    {
+      "text": "Bu sayı hadis kitaplarında yok. Araştırmacı Ayşe Esra Şahyar onu bir Şii yazarın kitabına kadar izler.",
+      "prompt": "An old handwritten manuscript book open on a reading stand in a dim library, lamp light, script not readable",
+      "sicak": true
+    },
+    {
+      "text": "Bazı tarikat çevrelerinde o güne özel dualar okunduğu anlatılır.",
+      "prompt": "Silhouettes of men seen from far behind sitting in a dim lamp-lit room of an old house, quiet night",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Ama inanış çok daha eski. TDV'ye göre İslam öncesi Araplar da Safer'i uğursuz sayardı.",
+      "prompt": "Ancient desert caravan resting at night by a fire, tents and camels as silhouettes under a thin moon",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Kanıtlanan şu: TDV, bu aya özel ibadet rivayetlerinin aslı olmadığını yazar. 320 bin sayısının sahih dayanağı yok.",
+      "prompt": "A calm sunrise over the same Anatolian town, clouds clearing, minaret silhouette",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen o çarşamba evden çıkar mıydın? Dosya hâlâ açık. Bunu her işini çarşambaya bırakan arkadaşına gönder.",
+      "prompt": "A closed wooden door of a village house at dawn, a single lamp still burning in the window",
+      "sicak": true,
+      "sis": 0.3
+    }
+  ],
+  "caption": "Yılın hangi günü 320 bin bela iner? 🌑\n\nSafer'in son çarşambası: Bu korku nereden geldi?\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#saferayı",
+    "#sonçarşamba",
+    "#halkinanışları",
+    "#anadoluinanışları",
+    "#kayıpvakalar"
+  ]
+}

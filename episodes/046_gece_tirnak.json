@@ -1,0 +1,65 @@
+{
+  "id": "046",
+  "slug": "gece_tirnak",
+  "title": "Gece Tırnak",
+  "seed": 93402,
+  "kanca_yazi": "Gece tırnak kesersen ne olur?",
+  "scenes": [
+    {
+      "text": "Gece tırnak kesersen ne olur? Belki senin de elinden makası alıp 'Gece kesilmez' diyen biri olmuştur.",
+      "prompt": "An old woman's hand seen from above taking small scissors from a young hand by dim lamp light on a patterned rug",
+      "yer": "Tomarza, Kayseri, Türkiye · Gece",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Bu kural Anadolu'nun her yerinde aynı. Halkbilimci Yaşar Kalafat da kısaca yazar: Anadolu'da gece tırnak kesilmez.",
+      "prompt": "A dark Anatolian village at night under stars, a few windows lit by oil lamps, stone houses",
+      "sis": 0.3
+    },
+    {
+      "text": "Kayseri Tomarza'da derlenen inanışa göre gece tırnak kesmek uğursuzluktur.",
+      "prompt": "Small old scissors lying on a wooden floor next to a flickering candle, long shadows",
+      "sicak": true
+    },
+    {
+      "text": "Daha korkuncu: Orada gece kesilen tırnağın ömrü kısalttığına inanılır.",
+      "prompt": "A candle burning low and nearly out in a dark room, wax dripping, a window with night outside",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Kesilen tırnak da öylece atılmaz. Tomarza'da toprağa gömülür; ayak altında kalması iyi sayılmaz.",
+      "prompt": "Hands seen from above burying something small in dark garden soil beside a stone house at dusk",
+      "sis": 0.2
+    },
+    {
+      "text": "Kalafat'ın derlemesine göre kâğıda sarılıp kuytu bir yere sokulur. Savurmak günah sayılır.",
+      "prompt": "A tiny folded paper pushed into a crack of an old stone wall, lantern light, deep shadows",
+      "sicak": true
+    },
+    {
+      "text": "Aynı köyde başka gece kuralları da var: Kötü varlıklar gelmesin diye akşam dışarıya sıcak su dökülmez.",
+      "prompt": "Steam rising from a doorstep in a dark village alley at night, a woman seen from behind stopping with a copper pot in her hands",
+      "sis": 0.35
+    },
+    {
+      "text": "Kanıtlanan şu: Bir araştırma bu inancın elektriksiz gecelerden kalmış olabileceğini yazar. Karanlıkta makas, parmağı da keserdi.",
+      "prompt": "An old kerosene lamp casting weak light in a dark village room, scissors on the table",
+      "sicak": true
+    },
+    {
+      "text": "Sen bu gece tırnaklarını keser miydin? Dosya hâlâ açık. Bunu gece yarısı tırnak kesen arkadaşına gönder.",
+      "prompt": "A dark bedroom window at midnight, moonlight on a small table with scissors, curtains moving",
+      "sis": 0.3
+    }
+  ],
+  "caption": "Gece tırnak kesersen ne olur? ✂️\n\nAnadolu'nun en yaygın gece yasaklarından biri ve kesilen tırnağa ne yapıldığı.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#gecetırnakkesilmez",
+    "#batılinançlar",
+    "#anadoluinanışları",
+    "#halkinanışları",
+    "#kayıpvakalar"
+  ]
+}

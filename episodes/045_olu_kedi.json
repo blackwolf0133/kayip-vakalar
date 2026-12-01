@@ -1,0 +1,68 @@
+{
+  "id": "045",
+  "slug": "olu_kedi",
+  "title": "Ölü ve Kedi",
+  "seed": 93401,
+  "kanca_yazi": "Ölünün odasına kedi neden sokulmaz?",
+  "scenes": [
+    {
+      "text": "Ölünün odasına kedi neden sokulmaz? O gece kapı sıkıca kapanır ve biri sabaha kadar başında bekler.",
+      "prompt": "A closed wooden door of an old Anatolian stone house at night, a thin line of oil lamp light under it, a black cat sitting in the dark corridor facing the door",
+      "yer": "Şanlıurfa, Türkiye · Ölüm gecesi",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Anadolu'da biri ölünce ev bir anda sessizleşir. Ölü yalnız bırakılmaz, ışık söndürülmez.",
+      "prompt": "A dim room in a village house at night, a body-shaped form under a white sheet on a low bed seen from the doorway, relatives seen from behind sitting on floor cushions, oil lamp",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Bir kural daha konur: Bu odaya kedi girmeyecek.",
+      "prompt": "A woman seen from behind gently pushing a cat out through a half-open wooden door, lamp-lit room behind her",
+      "sicak": true
+    },
+    {
+      "text": "Şanlıurfa'da derlenen inanışa göre cenaze evden çıkmadan üstünden kedi atlarsa, ölü hortlar.",
+      "prompt": "The shadow of a leaping cat cast huge on a whitewashed wall above a sheet-covered bed, flickering candle light",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Karabük'te başka bir korku anlatılır: Kedi ölünün üstünden atlarsa o evden yeni cenazeler çıkar.",
+      "prompt": "A narrow village street at night, an old wooden house with one lit window, a cat on the roof silhouetted against the moon",
+      "sis": 0.35
+    },
+    {
+      "text": "Tekirdağ'da kedi, ölünün yıkandığı suyun üstünden bile atlatılmaz. Atlarsa ölünün cadı olacağına inanılır.",
+      "prompt": "A copper basin of water on a stone courtyard floor at night, a cat's glowing eyes in the darkness beyond it, lantern light",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Bulgaristan Türkleri arasında anlatılana göre kedi, dokuz canından birini ölüye geçirebilir.",
+      "prompt": "A black cat sitting motionless at the foot of a covered bed, only its eyes catching the candle light, deep shadows",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Kanıtlanan şu: Bu inanış Urfa'dan Tekirdağ'a folklor derlemelerinde kayıtlı. Ama hiçbir kayıtta hortlayan bir ölü yok.",
+      "prompt": "Old folklore notebooks and handwritten pages stacked on a wooden table beside an oil lamp in a dark room",
+      "sicak": true
+    },
+    {
+      "text": "Sen o gece kediyi kapıda tutabilir miydin? Dosya hâlâ açık. Bunu kedisiyle uyuyan arkadaşına gönder.",
+      "prompt": "A village house at dawn, a cat sitting alone on the doorstep, mist over the courtyard",
+      "sis": 0.4
+    }
+  ],
+  "caption": "Ölünün odasına kedi neden sokulmaz? 🐈‍⬛\n\nUrfa'dan Tekirdağ'a, cenaze evinde kediyle ilgili en ürkütücü Anadolu inanışları.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#ölümadetleri",
+    "#anadoluinanışları",
+    "#halkinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

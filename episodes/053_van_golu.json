@@ -1,0 +1,64 @@
+{
+  "id": "053",
+  "slug": "van_golu",
+  "title": "Van Gölü Canavarı",
+  "seed": 93407,
+  "kanca_yazi": "Van Gölü'nde insanı suya çeken ne?",
+  "scenes": [
+    {
+      "text": "Van Gölü'nde insanı suya çeken bir şey mi var? 1889'da bir gazete tam olarak bunu yazdı.",
+      "prompt": "The vast dark surface of Lake Van at dusk, a long shape-like ripple in the middle of the water, mountains behind",
+      "yer": "Van Gölü, Türkiye · 1889",
+      "sis": 0.3
+    },
+    {
+      "text": "29 Nisan 1889. Osmanlı gazetesi Saadet, Van'dan şaşırtıcı bir haber verir.",
+      "prompt": "An old printing press room in Ottoman times lit by oil lamps, stacks of newspapers, no readable text",
+      "sicak": true,
+      "sis": 0.15
+    },
+    {
+      "text": "Habere göre gölden çıkan bir yaratık bir adamı suya sürüklemiştir.",
+      "prompt": "A lonely lakeshore at night, a man's silhouette at the water's edge, something dark rising from the water behind him, no clear form",
+      "sis": 0.4
+    },
+    {
+      "text": "Sonra uzun bir sessizlik. Ta ki 1997'ye kadar.",
+      "prompt": "Still black water of the lake under a cloudy night sky, a distant village light on the shore",
+      "sis": 0.35
+    },
+    {
+      "text": "Van'da bir adam, kamerasıyla gölde yüzen karanlık bir şekil çektiğini söyler. Görüntü dünyaya yayılır.",
+      "prompt": "A dark hump-like shape far away on a sunny lake surface, seen through a low-quality camera view, water splashing",
+      "sis": 0.15
+    },
+    {
+      "text": "Görüntüdeki şey bir hayvan mı, başka bir şey mi? Tartışma yıllarca sürer.",
+      "prompt": "Fishermen seen from behind on a small wooden boat staring at the open lake, grey morning light",
+      "sis": 0.3
+    },
+    {
+      "text": "Eleştirmenler kameranın hiç yana dönmediğine dikkat çeker; şeklin bir tekneyle çekiliyor olabileceğini söyler.",
+      "prompt": "A ripple trail on a lake surface leading toward a distant boat, hazy afternoon light",
+      "sis": 0.2
+    },
+    {
+      "text": "Kanıtlanan şu: Gölde böyle bir canlının izi hiç bulunamadı. 2025'te bir gazeteci, efsaneyi kendisinin yarattığını söyledi.",
+      "prompt": "Lake Van at sunrise, calm and empty, an old stone fortress silhouette on the shore",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen o gölde gece yüzmeye girer miydin? Dosya hâlâ açık. Bunu Van'a gidecek birine gönder.",
+      "prompt": "Moonlight on the black water of the lake at night, a single wave moving where there is no wind",
+      "sis": 0.35
+    }
+  ],
+  "caption": "Van Gölü'nde insanı suya çeken ne? 🌊\n\n1889'daki gazete haberinden 1997 videosuna Van Gölü Canavarı.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#vangölücanavarı",
+    "#vangölü",
+    "#gizemliolaylar",
+    "#efsane",
+    "#kayıpvakalar"
+  ]
+}

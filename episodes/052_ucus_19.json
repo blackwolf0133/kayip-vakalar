@@ -1,0 +1,63 @@
+{
+  "id": "052",
+  "slug": "ucus_19",
+  "title": "Uçuş 19",
+  "seed": 93408,
+  "kanca_yazi": "İki pusulası birden neden bozuldu?",
+  "scenes": [
+    {
+      "text": "Pilotun iki pusulası birden neden bozuldu? Okyanusun üstünde nerede olduğunu bilmiyordu.",
+      "prompt": "An old aircraft compass needle spinning in a dim 1940s cockpit, dark ocean through the canopy",
+      "yer": "Fort Lauderdale, ABD · 1945",
+      "sis": 0.2
+    },
+    {
+      "text": "5 Aralık 1945. Beş Amerikan torpido uçağı Florida'dan eğitim uçuşuna kalkar. İçlerinde 14 kişi.",
+      "prompt": "Five 1940s propeller torpedo bombers flying in formation over the sea in afternoon light, seen from far away",
+      "sis": 0.1
+    },
+    {
+      "text": "Liderleri Teğmen Charles Taylor. Bir buçuk saat sonra telsizde: İki pusulam da çalışmıyor.",
+      "prompt": "A pilot seen from behind in a cramped cockpit holding a radio microphone, clouds darkening outside",
+      "sis": 0.25
+    },
+    {
+      "text": "Taylor, Florida Keys adalarının üstünde olduğuna emin. Bir öğrenci söylenir: Batıya uçsak eve döneriz.",
+      "prompt": "Small islands below grey clouds seen from a high cockpit, endless ocean to the horizon",
+      "sis": 0.3
+    },
+    {
+      "text": "Hava kararır. Son mesajlardan biri: İlk uçağın yakıtı on galonun altına inince hep birlikte suya ineceğiz.",
+      "prompt": "Planes flying low over a stormy night ocean, faint navigation lights, heavy rain",
+      "sis": 0.35
+    },
+    {
+      "text": "Onları aramaya giden 13 kişilik bir deniz uçağı da kaybolur. Bir tanker gökte alev görür.",
+      "prompt": "A tanker ship on a dark sea at night, a distant flash of flame in the sky reflected on the water",
+      "sis": 0.3
+    },
+    {
+      "text": "Efsane kısmı: 'Okyanus bile tuhaf görünüyor' sözü kayıtlarda yok. Sonradan eklendi ve Bermuda Şeytan Üçgeni'ni besledi.",
+      "prompt": "A huge dark whirlpool-like storm over an ocean seen from above, clouds spiraling",
+      "sis": 0.4
+    },
+    {
+      "text": "Kanıtlanan şu: Hiçbir enkaz bulunamadı. En güçlü açıklama, yakıtı biten uçakların fırtınalı denize inmesi.",
+      "prompt": "Rough grey ocean at dawn, empty to the horizon, a search plane far away",
+      "sis": 0.25
+    },
+    {
+      "text": "Sen pusulan bozulsa hangi yöne uçardın? Dosya hâlâ açık. Bunu yön duygusuna fazla güvenen arkadaşına gönder.",
+      "prompt": "An empty night ocean under stars, a single faint light far on the horizon",
+      "sis": 0.3
+    }
+  ],
+  "caption": "İki pusulası birden neden bozuldu? 🧭\n\n1945: 5 uçak, 14 kişi ve onları aramaya giden 13 kişi daha.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#uçuş19",
+    "#bermudaşeytanüçgeni",
+    "#kayıpuçak",
+    "#gizemliolaylar",
+    "#kayıpvakalar"
+  ]
+}

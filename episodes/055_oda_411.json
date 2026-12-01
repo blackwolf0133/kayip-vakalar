@@ -1,0 +1,67 @@
+{
+  "id": "055",
+  "slug": "oda_411",
+  "title": "Oda 411",
+  "seed": 93406,
+  "kanca_yazi": "Bu odanın döşemesi altında ne vardı?",
+  "scenes": [
+    {
+      "text": "Bir otel odasının döşemesi altında neden bir anahtar saklıydı? Onu bulduran bir medyumdu.",
+      "prompt": "Old wooden floorboards pried open in a dim hotel room, a small rusty key in the dark gap, lamp light",
+      "yer": "Pera Palas, İstanbul, Türkiye · 1979",
+      "sicak": true,
+      "sis": 0.15
+    },
+    {
+      "text": "Aralık 1926. Polisiye yazarı Agatha Christie bir akşam İngiltere'deki evinden çıkar ve kaybolur.",
+      "prompt": "A woman seen from far behind walking away from a lone car on a foggy English country road at night",
+      "sis": 0.45
+    },
+    {
+      "text": "Binlerce kişi onu arar. 11 gün sonra Harrogate'te bir otelde bulunur. Başka bir isimle kayıt yaptırmıştır.",
+      "prompt": "Search parties with lanterns crossing a misty moor at night, figures seen from far away",
+      "sis": 0.4
+    },
+    {
+      "text": "O 11 gün hiçbir zaman tam açıklanmaz.",
+      "prompt": "An empty hotel corridor in the 1920s, a single door slightly open, dim lamps",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "1979'da bu olay üzerine bir film çekilir. Warner Bros, Hollywood'dan medyum Tamara Rand'i çağırır.",
+      "prompt": "A dark room with a round table and a single candle, a woman's silhouette seen from behind with hands on the table",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Anlatılana göre Rand, transa geçince bir yer söyler: İstanbul, Pera Palas, 411 numaralı oda. Döşemenin altında bir anahtar.",
+      "prompt": "A grand old Istanbul hotel facade at night in light rain, a single lit window on the upper floor",
+      "sis": 0.3
+    },
+    {
+      "text": "7 Mart 1979'da gazeteciler önünde tahtalar sökülür. Altından paslı, küçük bir anahtar çıkar.",
+      "prompt": "Workmen seen from behind lifting floorboards, camera flashes in a dark ornate room",
+      "sicak": true
+    },
+    {
+      "text": "Kanıtlanan şu: Anahtar gerçekten bulundu. Ama Christie'nin o odada kaldığı belgelenmedi; bazıları bunu bir reklam oyunu sayıyor.",
+      "prompt": "A small rusty key on a velvet cloth under a lamp, an old typewriter blurred in the background",
+      "sicak": true
+    },
+    {
+      "text": "Sen o anahtarla hangi kapıyı açmaya çalışırdın? Dosya hâlâ açık. Bunu polisiye okumadan uyuyamayan arkadaşına gönder.",
+      "prompt": "A dark hotel door at the end of a long corridor at night, a thin line of light under it",
+      "sicak": true,
+      "sis": 0.3
+    }
+  ],
+  "caption": "Bu odanın döşemesi altında ne vardı? 🗝️\n\nAgatha Christie'nin kayıp 11 günü ve Pera Palas'taki 411 numaralı oda.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#perapalas",
+    "#agathachristie",
+    "#istanbul",
+    "#gizemliolaylar",
+    "#kayıpvakalar"
+  ]
+}

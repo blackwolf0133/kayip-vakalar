@@ -1,0 +1,63 @@
+{
+  "id": "047",
+  "slug": "seytan_dugunu",
+  "title": "Şeytan Düğünü",
+  "seed": 93403,
+  "kanca_yazi": "Tarlada dönen tozun içinde kim var?",
+  "scenes": [
+    {
+      "text": "Tarlada dönen o toz bulutunun içinde kim var? Bingöl'de anlatılan cevap: Bir düğün.",
+      "prompt": "A tall spinning column of dust moving across a dry Anatolian field in harsh afternoon light, a lone farmer seen from far behind",
+      "yer": "Bingöl, Türkiye · Yaz",
+      "sis": 0.2
+    },
+    {
+      "text": "Sıcak bir öğleden sonra. Rüzgâr yokken toz birden dönmeye başlar ve tarlanın içinde yürür.",
+      "prompt": "Dry wheat field under a pale burning sky, dust starting to swirl from the ground, stone village far behind",
+      "sis": 0.15
+    },
+    {
+      "text": "Halkbilimci Yaşar Kalafat, Bingöl'de derlenen inanışı yazar: Hortum biçimindeki toz bulutu cin düğünüdür.",
+      "prompt": "Inside a whirling dust cloud, vague dark shapes like dancing silhouettes barely visible through the dust",
+      "sis": 0.4
+    },
+    {
+      "text": "Isparta'nın ve Silifke'nin köylerinde kasırgaya 'şeytan düğünü' denir. Derleme Sözlüğü'nde bir adı daha var: şeytan gelini.",
+      "prompt": "A violent storm sweeping over a mountain village with stone houses, trees bending, dark clouds",
+      "sis": 0.3
+    },
+    {
+      "text": "Azerbaycan'da da fırtına çıkınca 'Şeytan gelin getiriyor' denir.",
+      "prompt": "A dark windstorm over open steppe at dusk, dust and leaves spiraling up into the sky",
+      "sis": 0.35
+    },
+    {
+      "text": "Anlatılana göre şeytan düğünü varken ıssız ormana ve yıkıntılara gidilmez. Cinlerin insanı kaçırabileceğine inanılır.",
+      "prompt": "Ruins of an old stone building on a hill during a dust storm, a shadowy figure-like shape in the swirling dust, no clear form",
+      "sis": 0.45
+    },
+    {
+      "text": "Bingöl'de doluya karşı da bir âdet derlenmiş: Dolu yağarken önüne bir parça demir atılır.",
+      "prompt": "Hailstones bouncing on a dirt village yard, an old iron piece lying on the ground, dark sky",
+      "sis": 0.2
+    },
+    {
+      "text": "Kanıtlanan şu: Bilim bu dönen sütunlara 'toz şeytanı' der. Isınan yerden yükselen hava dönerek tozu göğe çeker.",
+      "prompt": "A dust devil seen from far away crossing a hot plain, heat haze, clear explanation-like calm view",
+      "sis": 0.1
+    },
+    {
+      "text": "Sen sana doğru gelen bir toz hortumunun içine bakar mıydın? Dosya hâlâ açık. Bunu tarlada çalışan birine gönder.",
+      "prompt": "A spinning dust column approaching an empty dirt road at sunset, the camera low on the ground",
+      "sis": 0.3
+    }
+  ],
+  "caption": "Tarlada dönen tozun içinde kim var? 🌪️\n\nAnadolu'da hortuma neden 'cin düğünü', 'şeytan düğünü' dendi?\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#şeytandüğünü",
+    "#cindüğünü",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

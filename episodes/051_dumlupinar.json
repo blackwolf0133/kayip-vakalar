@@ -1,0 +1,64 @@
+{
+  "id": "051",
+  "slug": "dumlupinar",
+  "title": "Dumlupınar",
+  "seed": 93405,
+  "kanca_yazi": "Denizin dibinden kim sesleniyordu?",
+  "scenes": [
+    {
+      "text": "Boğazın dibinden yukarıya kim sesleniyordu? Suyun üstünde yalnızca küçük bir şamandıra sallanıyordu.",
+      "prompt": "A small rescue buoy floating alone on dark choppy water of a strait at dawn, distant hills, mist",
+      "yer": "Nara Burnu, Çanakkale, Türkiye · 1953",
+      "sis": 0.35
+    },
+    {
+      "text": "4 Nisan 1953, gece saat ikiyi geçiyor. Denizaltı Dumlupınar bir tatbikattan dönüyor.",
+      "prompt": "A 1950s submarine moving on the surface of a dark strait at night, lights of a coastal town far away",
+      "sis": 0.3
+    },
+    {
+      "text": "Karanlıkta İsveç bandıralı Naboland gemisi ona çarpar. Denizaltı Nara Burnu açıklarında batar.",
+      "prompt": "A large cargo ship looming out of night fog toward a small submarine silhouette, dark water",
+      "sis": 0.4
+    },
+    {
+      "text": "Köprüüstündeki beş kişi denize düşer ve kurtarılır. Aşağıda, kıç torpido dairesinde 22 kişi hâlâ yaşıyor.",
+      "prompt": "The dim interior of an old submarine compartment, pipes and valves, a single weak lamp, shadowy figures seen from behind",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Mürettebat bir şamandıra salar. İçinde, denizaltıya kabloyla bağlı bir telefon vardır. Sabah onu bir motor bulur.",
+      "prompt": "A small motorboat approaching a floating buoy at grey dawn, a long cable disappearing into deep water",
+      "sis": 0.3
+    },
+    {
+      "text": "Telefonda Astsubay Selami Özben konuşur. Ondan kalan söz hâlâ anılır: Vatan sağ olsun.",
+      "prompt": "A sailor seen from behind holding an old telephone receiver at a floating buoy, rough sea, grey sky",
+      "sis": 0.3
+    },
+    {
+      "text": "Kurtarma gemisi geç gelir. Akıntı ve fırtına dalgıçları 90 metreye indirmez. Kablo kopar, ses kesilir.",
+      "prompt": "A rescue ship in a storm on a strait, divers seen from far away on deck, huge waves",
+      "sis": 0.4
+    },
+    {
+      "text": "Kanıtlanan şu: 81 denizci şehit oldu. Rivayete göre telefondan son duyulan bir türküydü; bunu doğrulayan bir belge yok.",
+      "prompt": "A quiet memorial on a green headland overlooking a strait at sunset, a buoy-shaped monument, no text",
+      "sis": 0.2
+    },
+    {
+      "text": "Sen o şamandıranın başında son sesi bekleyebilir miydin? Dosya hâlâ açık. Bunu Çanakkale'den geçecek birine gönder.",
+      "prompt": "Calm dark water of the strait at night with a single light on the far shore, mist",
+      "sis": 0.35
+    }
+  ],
+  "caption": "Denizin dibinden bir telefon çaldı. 🌊\n\n1953, Çanakkale: Dumlupınar denizaltısının 81 denizcisini saygıyla anıyoruz.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#dumlupınar",
+    "#çanakkale",
+    "#denizaltı",
+    "#tarihtebugün",
+    "#kayıpvakalar"
+  ]
+}
