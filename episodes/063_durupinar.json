@@ -1,0 +1,64 @@
+{
+  "id": "063",
+  "slug": "durupinar",
+  "title": "Dağdaki Gemi",
+  "seed": 93505,
+  "kanca_yazi": "Bu tepede gerçekten bir gemi mi var?",
+  "scenes": [
+    {
+      "text": "Bu tepedeki gemi biçimi gerçekten bir gemi mi? Havadan bakınca tam bir gövde görünüyor.",
+      "prompt": "Aerial view of a huge boat-shaped earth formation on a barren mountain slope in eastern Anatolia, low clouds, dramatic light",
+      "yer": "Üzengili, Doğubayazıt, Ağrı, Türkiye · 1959",
+      "sis": 0.25
+    },
+    {
+      "text": "1959. Türk Hava Kuvvetleri, NATO için bölgenin havadan fotoğraflarını çeker.",
+      "prompt": "A 1950s military reconnaissance plane flying over snowy eastern Anatolian mountains, seen from far away",
+      "sis": 0.2
+    },
+    {
+      "text": "Fotoğrafları inceleyen Yüzbaşı İlhan Durupınar, Doğubayazıt yakınlarındaki tepelerde tuhaf bir şekil fark eder.",
+      "prompt": "Old black and white aerial photographs spread on a desk under a lamp, a magnifying glass, no readable text, an officer's silhouette from behind",
+      "sicak": true,
+      "sis": 0.1
+    },
+    {
+      "text": "Topraktan yükselen, 150 metreyi aşan, sivri burunlu bir gemiye benzeyen bir çıkıntı.",
+      "prompt": "A long ship-shaped mound of earth with a pointed bow on a mountain slope at dusk, a small figure standing far beside it for scale",
+      "sis": 0.25
+    },
+    {
+      "text": "Halk arasında hemen yayılır: Nuh'un gemisi. Ağrı, tufan anlatılarıyla anılan dağdır.",
+      "prompt": "Snow-capped Mount Ararat towering over dark hills under a stormy sky, mist on the slopes",
+      "sis": 0.3
+    },
+    {
+      "text": "1960'ta bir Amerikan ekibi gelir, kazar, ölçer. Life dergisi sonucu yazar: İnsan yapımı olduğuna dair iz yok.",
+      "prompt": "1960s expedition silhouettes digging on a muddy mountain slope, tents and equipment, overcast sky",
+      "sis": 0.2
+    },
+    {
+      "text": "Ama şekil yerinde durur. 1987'de alan tescil edilir. Ziyaretçiler hâlâ gelir.",
+      "prompt": "A small stone viewing terrace overlooking the boat-shaped formation in a remote valley, a few distant visitors from behind",
+      "sis": 0.15
+    },
+    {
+      "text": "Kanıtlanan şu: Jeologlara göre bu, kayan çamurun bir kaya kütlesinin çevresinde aldığı şekil. 2026'da yeniden örnek alındı; sonuçlar bekleniyor.",
+      "prompt": "Layers of earth, mud and rock in a hillside cut, a geologist's silhouette with a hammer, cold evening light",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen o tepeye çıksan gövdenin üstünde yürür müydün? Dosya hâlâ açık. Bunu Ağrı'da yaşayan birine gönder.",
+      "prompt": "The boat-shaped formation seen at night under a full moon, Mount Ararat faint in the background, fog drifting",
+      "sis": 0.35
+    }
+  ],
+  "caption": "Bu tepede gerçekten bir gemi mi var? ⛰️\n\n1959'da bir hava fotoğrafında ortaya çıkan şekil 60 yılı aşkın süredir tartışılıyor.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#durupınar",
+    "#nuhungemisi",
+    "#ağrıdağı",
+    "#gizemliolaylar",
+    "#kayıpvakalar"
+  ]
+}

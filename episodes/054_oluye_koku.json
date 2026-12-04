@@ -1,0 +1,71 @@
+{
+  "id": "054",
+  "slug": "oluye_koku",
+  "title": "Ölüye Koku",
+  "seed": 93504,
+  "kanca_yazi": "Cenaze evinden neden kızartma kokusu yükselir?",
+  "scenes": [
+    {
+      "text": "Cenazenin çıktığı evden o gece neden kızartma kokusu yükselir? Bu koku yaşayanlar için değil.",
+      "prompt": "A village house at night with smoke rising from the chimney, a single lit window, empty courtyard, fog",
+      "yer": "Edirne, Türkiye · Ölüm gecesi",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Anadolu'da ve Balkanlar'da biri ölünce o evde yağ kızdırılır. Helva kavrulur, lokma dökülür.",
+      "prompt": "A large copper pan of semolina halva being stirred over a wood fire in a dark kitchen, steam rising, hands only",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Bir halkbilimi çalışması bu âdetin adını koyar: Yağ kokutma. Koku, ölünün ruhuna gitsin diye.",
+      "prompt": "Smoke and steam curling up from a pan toward a dark wooden ceiling, drifting out through a small open window",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Edirne'deki Pomaklar arasında yedi gece lokma dağıtılır. Ölüye koku olsun diye.",
+      "prompt": "Neighbors' silhouettes carrying plates down a dark cobbled village street at night, lanterns in hand",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Bulgaristan Türkleri arasında inanılır ki ruh üç gün evin çevresinde dolaşır. Ateşe yağ atılır.",
+      "prompt": "A faint shadowy presence near the wall of a village house at night, firelight flickering from inside, no clear form",
+      "sis": 0.4
+    },
+    {
+      "text": "Dikili'nin Çepni köylerinde ölünün yıkandığı yere su konur, ateş yakılır. Ruhun üç gün döndüğüne inanılır.",
+      "prompt": "A clay jug of water and a small fire burning beside an empty wooden washing board in a dark stone yard at night",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Edirne'de kandil ve cuma günleri helva yine kavrulur. Koku, ölülerin ruhlarına gitsin diye.",
+      "prompt": "A small mosque with a crescent on its minaret lit for a holy night, a village house with steaming chimney in the foreground",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Kanıtlanan şu: Bu âdetler yakın yıllarda yapılan saha derlemelerinde kayıtlı. Bugün helva çoğu yerde bir hayra dönüştü.",
+      "prompt": "Plates of halva on a wooden tray at a doorstep at dusk, calm soft light",
+      "sicak": true,
+      "sis": 0.1
+    },
+    {
+      "text": "Sen o üç gece o evde kalabilir miydin? Dosya hâlâ açık. Bunu helvayı en güzel kavuran büyüğüne gönder.",
+      "prompt": "An empty room with an unmade bed and a burning oil lamp, a window open to the night, curtain moving",
+      "sicak": true,
+      "sis": 0.35
+    }
+  ],
+  "caption": "Cenaze evinden neden kızartma kokusu yükselir? 🕯️\n\nAnadolu'da ve Balkanlar'da 'yağ kokutma': Koku ölünün ruhuna gitsin diye.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#yağkokutma",
+    "#ölüevi",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

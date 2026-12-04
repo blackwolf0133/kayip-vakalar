@@ -1,0 +1,64 @@
+{
+  "id": "052",
+  "slug": "yedi_uyurlar",
+  "title": "Yedi Uyurlar",
+  "seed": 93502,
+  "kanca_yazi": "Bu mağarada uyuyanlar kaç yıl uyudu?",
+  "scenes": [
+    {
+      "text": "Bu mağarada uyuyan gençler kaç yıl uyudu? Uyandıklarında kendilerini bir gün uyumuş sandılar.",
+      "prompt": "A dark rocky cave mouth in barren hills at night, faint moonlight on the stones, silhouettes of several young men lying asleep far inside",
+      "yer": "Tarsus, Mersin, Türkiye · Rivayet",
+      "sis": 0.3
+    },
+    {
+      "text": "Anlatılana göre putperest bir hükümdardan kaçan birkaç genç, köpekleriyle bir mağaraya sığındı.",
+      "prompt": "Silhouettes of a few young men in ancient cloaks seen from behind climbing a rocky slope at dusk, a dog walking with them",
+      "sis": 0.25
+    },
+    {
+      "text": "Halk onları Ashab-ı Kehf ya da Yedi Uyurlar diye bilir. Köpeğin adı anlatılarda Kıtmîr'dir.",
+      "prompt": "Inside a cave, the silhouette of a dog lying at the entrance with its front legs stretched out, moonlight behind it",
+      "sis": 0.3
+    },
+    {
+      "text": "Uyandıklarında içlerinden biri gümüş parayla yiyecek almak için şehre indi.",
+      "prompt": "A lone cloaked figure seen from behind walking down a stone road toward an ancient walled town at dawn",
+      "sis": 0.2
+    },
+    {
+      "text": "Anlatılara göre para çok eskiydi. Çarşıdakiler şaşırdı ve sır ortaya çıktı.",
+      "prompt": "An ancient silver coin on a wooden market counter, merchants' blurred silhouettes in the background, warm lamp light",
+      "sicak": true,
+      "sis": 0.1
+    },
+    {
+      "text": "Rivayete göre o uyku tam 309 yıl sürdü.",
+      "prompt": "Time-worn cave interior with dust and roots growing over stones, a pale shaft of light falling inside",
+      "sis": 0.35
+    },
+    {
+      "text": "Hristiyan anlatısında aynı hikâye Efes'te geçer: İmparator Decius döneminde, 250 yılı civarında.",
+      "prompt": "Ancient ruins of Ephesus on a hillside under a stormy evening sky, seen from far away",
+      "sis": 0.2
+    },
+    {
+      "text": "Kanıtlanan şu: Mağaranın yeri hiçbir kayıtta kesin değil. Anadolu'da üç yer onu sahiplenir: Efes, Tarsus ve Afşin.",
+      "prompt": "A small stone mosque with a crescent on its minaret beside a rocky hillside cave at sunset, Tarsus countryside",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen bir gece uyuyup üç yüz yıl sonra uyansan, ilk kimi arardın? Dosya hâlâ açık. Bunu uykusuna düşkün arkadaşına gönder.",
+      "prompt": "The mouth of a dark cave at first light, mist drifting out of it, a dog's silhouette waiting at the entrance",
+      "sis": 0.3
+    }
+  ],
+  "caption": "Bu mağarada uyuyanlar kaç yıl uyudu? 🕯️\n\nEfes, Tarsus ve Afşin: Üç şehir aynı mağaranın kendilerinde olduğunu söylüyor.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#ashabıkehf",
+    "#yediuyurlar",
+    "#tarsus",
+    "#gizemliolaylar",
+    "#kayıpvakalar"
+  ]
+}

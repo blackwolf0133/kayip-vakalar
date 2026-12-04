@@ -1,0 +1,66 @@
+{
+  "id": "062",
+  "slug": "kaspar_hauser",
+  "title": "Karanlıktan Gelen Çocuk",
+  "seed": 93506,
+  "kanca_yazi": "Bu çocuk 16 yıl nerede saklandı?",
+  "scenes": [
+    {
+      "text": "Bu çocuk on altı yıl nerede saklandı? Şehre geldiğinde neredeyse tek bir cümle biliyordu.",
+      "prompt": "A teenage boy's silhouette from behind standing alone in an empty 19th-century German town square at dusk, holding letters",
+      "yer": "Nürnberg, Almanya · 1828",
+      "sis": 0.25
+    },
+    {
+      "text": "26 Mayıs 1828. Nürnberg'de bir meydanda yaklaşık 16 yaşında bir genç belirir. Elinde iki mektup var.",
+      "prompt": "Old cobbled street of Nuremberg with half-timbered houses, evening light, a lonely figure far away",
+      "sis": 0.2
+    },
+    {
+      "text": "Sorulara hep aynı cümleyle cevap verir: 'Babam gibi süvari olmak istiyorum.'",
+      "prompt": "A dim 19th-century police room lit by a candle, a boy's silhouette sitting on a bench, a uniformed man's back",
+      "sicak": true,
+      "sis": 0.15
+    },
+    {
+      "text": "Adı Kaspar Hauser. Anlattığına göre bütün çocukluğu karanlık bir hücrede, ekmek ve suyla geçti.",
+      "prompt": "A tiny dark stone cell with a single slit of light, a piece of bread and a water jug on the floor",
+      "sis": 0.35
+    },
+    {
+      "text": "1829'da alnından yaralı bulunur. Başı örtülü bir adamın saldırdığını söyler.",
+      "prompt": "A shadowy hooded figure disappearing down a dark stairway of an old house, candlelight on the wall",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Aralık 1833. Ansbach'ta bir saray bahçesinde ağır yaralanır; birkaç gün sonra hayatını kaybeder.",
+      "prompt": "A snowy formal palace garden at dusk in Ansbach, bare trees, a lone figure far away walking, cold light",
+      "sis": 0.3
+    },
+    {
+      "text": "Bahçede bulunan bir kesenin içinden, aynada okunacak şekilde ters yazılmış bir not çıkar.",
+      "prompt": "A small purple cloth purse lying in the snow of a garden path at dusk, an old folded paper beside it, no readable text",
+      "sis": 0.25
+    },
+    {
+      "text": "Yıllarca bir söylenti yaşadı: Kaçırılmış bir Baden prensiydi. Kanıtlanan şu: 2024'teki DNA çalışması bu bağı bulamadı.",
+      "prompt": "A modern laboratory with sample tubes under cold blue light, an old portrait frame silhouette in the corner without a face",
+      "sis": 0.1
+    },
+    {
+      "text": "Sen o kesedeki notu açar mıydın? Dosya hâlâ açık. Bunu gizem çözmeyi seven birine gönder.",
+      "prompt": "An old folded note in mirror writing held up to a candle-lit mirror in a dark room, unreadable",
+      "sicak": true,
+      "sis": 0.3
+    }
+  ],
+  "caption": "Bu çocuk 16 yıl nerede saklandı? 🕯️\n\n1828'de Nürnberg'de beliren Kaspar Hauser'in sırrı DNA'ya rağmen çözülmedi.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#kasparhauser",
+    "#gizem",
+    "#çözülmemişgizemler",
+    "#gizemliolaylar",
+    "#kayıpvakalar"
+  ]
+}

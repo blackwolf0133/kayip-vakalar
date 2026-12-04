@@ -1,0 +1,68 @@
+{
+  "id": "053",
+  "slug": "gece_sakiz",
+  "title": "Gece Sakızı",
+  "seed": 93503,
+  "kanca_yazi": "Gece çiğnediğin sakız gerçekten sakız mı?",
+  "scenes": [
+    {
+      "text": "Gece çiğnediğin o sakız gerçekten sakız mı? Büyüklerin cevabı tüylerini diken diken eder.",
+      "prompt": "A dark Anatolian village room at night, a single oil lamp on a low table, a young person's silhouette sitting alone, shadows on the walls",
+      "yer": "Anadolu, Türkiye · Gece",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Akşam olmuş, ev kararmış. Ağzında sakız var. Babaannen birden sana döner: 'Çıkar onu.'",
+      "prompt": "An old woman's silhouette from behind turning her head in a dim room lit by a wood stove, night outside the window",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Halk arasında inanılır ki gece çiğnenen sakız, sakız değildir. Ölü eti çiğniyorsundur.",
+      "prompt": "An old village cemetery at night with leaning stone grave markers and a gnarled tree, fog between the stones",
+      "sis": 0.45
+    },
+    {
+      "text": "Bu inanış, Kültür ve Turizm Bakanlığı'nın derlediği Türk halk inanışları arasında da yer alır. Yani bu sadece bir köyün korkusu değil.",
+      "prompt": "An old wooden chest of folk objects and dried herbs in a dark room, lit by a candle",
+      "sicak": true,
+      "sis": 0.15
+    },
+    {
+      "text": "Aynı listede başka gece kuralları da var: Gece evden dışarı tuz verilmez.",
+      "prompt": "A hand pulling back from a small bowl of salt at an open door at night, darkness outside, no face",
+      "sis": 0.25
+    },
+    {
+      "text": "Mezarlıktaki ağaçlar kesilmez. Anlatılana göre o ağaçların arasında cinler yaşar.",
+      "prompt": "Huge old trees standing among graves in a moonlit cemetery, a vague dark shadow between the trunks, no clear form",
+      "sis": 0.45
+    },
+    {
+      "text": "Ve bir kural daha: Gece mezarlıkta asla uyunmaz.",
+      "prompt": "A lonely path through a dark cemetery at night, an abandoned blanket on a stone, cold mist",
+      "sis": 0.4
+    },
+    {
+      "text": "Kanıtlanan şu: Bu yasağın nereden çıktığı hiçbir kaynakta belli değil. Ama kuşaktan kuşağa, hâlâ fısıltıyla anlatılıyor.",
+      "prompt": "A grandmother's silhouette telling a story to a child beside a stove in a dark stone house, seen from behind",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Sen bu gece sakızını çıkarır mıydın? Dosya hâlâ açık. Bunu gece sakız çiğneyen arkadaşına gönder.",
+      "prompt": "A window of a village house at night with a faint lamp inside, fog outside, a cemetery visible in the distance",
+      "sicak": true,
+      "sis": 0.35
+    }
+  ],
+  "caption": "Gece çiğnediğin sakız gerçekten sakız mı? 🌑\n\nAnadolu'da gece sakız çiğneyene büyüklerin söylediği o ürpertici söz.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#gecesakız",
+    "#batılinanç",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

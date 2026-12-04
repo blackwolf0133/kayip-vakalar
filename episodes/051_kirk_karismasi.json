@@ -1,0 +1,69 @@
+{
+  "id": "051",
+  "slug": "kirk_karismasi",
+  "title": "Kırk Karışması",
+  "seed": 93501,
+  "kanca_yazi": "İki lohusa neden aynı odaya girmez?",
+  "scenes": [
+    {
+      "text": "İki lohusa kadın neden aynı odaya sokulmaz? Biri ötekini basarsa bebeğe bir şey olur.",
+      "prompt": "Two old wooden doors facing each other in a dim corridor of an Anatolian stone house at night, faint oil lamp glow under one door, the shadow of a cradle on the wall",
+      "yer": "Mucur, Kırşehir, Türkiye · Kırk gün",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Anadolu'da doğumdan sonraki kırk gün tehlikeli sayılır. Anne de bebek de kırklıdır.",
+      "prompt": "A swaddled baby in an old wooden cradle beside a sleeping mother's silhouette, lit by a single candle in a village room",
+      "sicak": true,
+      "sis": 0.15
+    },
+    {
+      "text": "Kırşehir Mucur'da derlenen inanışa göre kırkı çıkmamış iki lohusa bir araya gelirse birbirini basar.",
+      "prompt": "Two women's silhouettes seen from far behind, approaching each other in a narrow stone village street at dusk",
+      "sis": 0.3
+    },
+    {
+      "text": "Anlatılana göre kırk basan bebek gelişmez, yürümez; hatta yaşamaz.",
+      "prompt": "An empty wooden cradle gently rocking by itself in a dark room, moonlight from a small window",
+      "sis": 0.35
+    },
+    {
+      "text": "Bu yüzden lohusanın yanına yeni gelin alınmaz. Cenaze ya da düğün evinden gelen de kapıdan döner.",
+      "prompt": "A visitor's silhouette standing at the threshold of an Anatolian house door at night, a lantern on the ground, not stepping in",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "İki kırklı yine de karşılaşırsa çaresi bellidir: Aralarında birer iğne ya da yazma değiştirirler.",
+      "prompt": "Close-up of two hands exchanging a sewing needle and a folded embroidered headscarf over a wooden table in lamplight, no faces",
+      "sicak": true,
+      "sis": 0.1
+    },
+    {
+      "text": "Kırkıncı gün suya kırk taş, kırk buğday tanesi atılır; anne ve bebek o suyla yıkanır.",
+      "prompt": "A copper bowl of water with small river stones and wheat grains at the bottom, steam rising, dark stone bathroom lit by an oil lamp",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Kanıtlanan şu: Bu inanış Kırşehir'den Gaziantep'e, Bursa'ya kadar onlarca araştırmada kayıtlı. Tıpta da lohusalık kırk gün kadar sürer.",
+      "prompt": "An old Anatolian village at dawn, smoke from chimneys, calm light over stone houses",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen kırklı bir bebeği görmeye giderken iğne alır mıydın? Dosya hâlâ açık. Bunu yeni anne olan birine gönder.",
+      "prompt": "A small wooden cradle in a dark room with a single candle burning beside it, a door slightly ajar",
+      "sicak": true,
+      "sis": 0.3
+    }
+  ],
+  "caption": "İki lohusa neden aynı odaya girmez? 👶🕯️\n\nAnadolu'da kırk gün boyunca anneyi ve bebeği 'basmasın' diye uyulan kurallar.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#kırkkarışması",
+    "#lohusa",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}
