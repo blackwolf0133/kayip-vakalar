@@ -1,0 +1,61 @@
+{
+  "id": "059",
+  "slug": "kuyu_basi",
+  "title": "Kuyu Başı",
+  "seed": 93601,
+  "kanca_yazi": "Gece kuyudan su çekersen ne çıkar?",
+  "scenes": [
+    {
+      "text": "Gece kuyudan su çekersen kovayla birlikte ne çıkar? Büyükler bu soruyu hiçbir zaman cevapsız bırakmazdı.",
+      "prompt": "An old stone well in a dark Anatolian village courtyard at night, a rope and wooden bucket hanging over the black opening, faint lantern glow",
+      "yer": "Şanlıurfa, Türkiye · Gece",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Anadolu'da kuyu başı, çeşme önü ve pınar kenarı cinlerin yeri sayılır. Halkbilimi araştırmaları bunu defalarca kaydetti.",
+      "prompt": "A lonely stone fountain and a well beside a dirt path outside an Anatolian village under a cold moon, mist on the ground",
+      "sis": 0.35
+    },
+    {
+      "text": "Urfa efsanelerinde anlatılana göre gece kuyudan su çekilirse, kuyunun içindekiler yukarı çıkar.",
+      "prompt": "Looking down into a deep dark stone well at night, the water surface far below faintly rippling, a vague shadow beneath the water",
+      "sis": 0.25
+    },
+    {
+      "text": "Erzurum'da derlenen anlatılarda kuyuya besmelesiz yaklaşan ya da içine ekmek artığı atan cezalandırılır.",
+      "prompt": "A snowy Erzurum village yard at night, a covered stone well with a wooden lid, a single oil lamp in a distant window",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Mardin'de ise cinlerin çocukları kandırıp suya, kuyuya çektiği anlatılır.",
+      "prompt": "A small child's silhouette seen from far behind standing near an old stone well in a Mardin stone courtyard at dusk, long shadows",
+      "sis": 0.3
+    },
+    {
+      "text": "Doğu Anadolu'da çocuklar 'Kuyu kızı' ile korkutulur. Kuyuya eğilirsen o seni aşağı çeker.",
+      "prompt": "The dark rim of a village well at night, long wet hair-like shadows on the inner stones, nothing clearly visible, moonlight",
+      "sis": 0.35
+    },
+    {
+      "text": "Kanıtlanan şu: Araştırmacılara göre kuyu kızı, çocukları ağzı açık kuyulardan uzak tutmak için anlatılan bir korku. Ve işe yaradı.",
+      "prompt": "An Anatolian village at dawn, a stone well covered with a heavy wooden lid, a mother's silhouette leading a child away by the hand",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen gece karanlıkta bir kuyunun içine eğilip aşağı bakar mıydın? Dosya hâlâ açık. Bunu köyde kuyusu olan arkadaşına gönder.",
+      "prompt": "A wooden bucket slowly rising out of a dark well at night, dripping water, lantern light flickering on the stones",
+      "sicak": true,
+      "sis": 0.3
+    }
+  ],
+  "caption": "Gece kuyudan su çekersen ne çıkar? 🪣🌑\n\nAnadolu'da kuyu başı neden cinlerin yeri sayılır, çocuklar neden 'kuyu kızı' ile korkutulur?\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#kuyukızı",
+    "#cinler",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

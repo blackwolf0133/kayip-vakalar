@@ -1,0 +1,66 @@
+{
+  "id": "061",
+  "slug": "ruyadaki_olu",
+  "title": "Rüyadaki Ölü",
+  "seed": 93603,
+  "kanca_yazi": "Rüyanda ölü biri seni çağırdı mı?",
+  "scenes": [
+    {
+      "text": "Rüyanda ölmüş biri seni yanına çağırdı mı? Sakın gitme, derler.",
+      "prompt": "A dark bedroom in an old Anatolian house at night, a person asleep seen from behind, a faint silhouette standing in a misty doorway",
+      "yer": "Ahlat, Bitlis, Türkiye · Gece",
+      "sis": 0.4
+    },
+    {
+      "text": "Anadolu'da ölülerin rüyaya girmesi sıradan sayılmaz. Her hareketin bir anlamı vardır.",
+      "prompt": "Old Seljuk-style tombstones on the shore of a lake under a full moon, thick fog drifting between them",
+      "sis": 0.4
+    },
+    {
+      "text": "Ahlat'ta derlenen inanışa göre ölü rüyada bir şey verirse iyi haberdir. Bir şey alırsa kötüye işarettir.",
+      "prompt": "Two hands reaching toward each other in a dreamlike fog, one holding a piece of bread, soft cold light, no faces",
+      "sis": 0.45
+    },
+    {
+      "text": "Çağırırsa söz değişir. 'Adam ister' derler. Yani evden biri daha gidecek.",
+      "prompt": "A long dark corridor of a stone house, a distant figure's silhouette beckoning at the far end in fog, a lamp on the floor",
+      "sicak": true,
+      "sis": 0.4
+    },
+    {
+      "text": "Malatya Arguvan'da ölmüş yakınını rüyada gören lokma yapıp komşulara dağıtır. Ocağa tuz atar, rüyayı akan suya anlatır.",
+      "prompt": "A woman's silhouette seen from behind kneeling beside a flowing village stream at dawn, a copper tray of fried dough beside her",
+      "sis": 0.2
+    },
+    {
+      "text": "Muğla Milas'ta ise yanan bir odun evden uzağa fırlatılır. Ölünün çağrısı onunla gitsin diye.",
+      "prompt": "A burning piece of firewood flying through the night air away from an old village house, sparks trailing",
+      "sicak": true,
+      "sis": 0.15
+    },
+    {
+      "text": "Aksaray'da anlatılana göre ölü yakınının rüyasına girip acıktığını söyler. Kırk yemeği bu yüzden verilir.",
+      "prompt": "A long village table with copper pots of food under oil lamps, silhouettes of people far away, one empty seat at the end",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Kanıtlanan şu: Bu inanışlar Ahlat'tan Milas'a, Aksaray'dan Arguvan'a folklor derlemelerinde kayıtlı. Çoğunun sonu aynı: Sadaka ve lokma.",
+      "prompt": "An Anatolian village at sunrise, a woman's silhouette handing a covered plate to a neighbor at a wooden gate",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen rüyanda seni çağıran o tanıdık sese gider miydin? Dosya hâlâ açık. Bunu rüyalarını anlatan birine gönder.",
+      "prompt": "An open door in a dark bedroom leading into white fog, an empty bed with rumpled sheets, moonlight",
+      "sis": 0.45
+    }
+  ],
+  "caption": "Rüyanda ölü biri seni çağırdı mı? 🕯️🌫️\n\nAnadolu'da ölünün rüyada vermesi, alması ve çağırması neden bu kadar önemsenir?\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#rüyadaölü",
+    "#rüyatabiri",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

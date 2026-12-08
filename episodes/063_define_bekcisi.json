@@ -1,0 +1,68 @@
+{
+  "id": "063",
+  "slug": "define_bekcisi",
+  "title": "Define Bekçisi",
+  "seed": 93605,
+  "kanca_yazi": "Bu defineyi kim bekliyor?",
+  "scenes": [
+    {
+      "text": "Toprağın altındaki defineyi kim bekliyor? Sivas'ta bu soru hep fısıltıyla sorulur.",
+      "prompt": "A dark rocky hillside near an Anatolian village under a full moon, a shovel stuck in freshly dug earth, an old lantern on a rock",
+      "yer": "Divriği, Sivas, Türkiye · Dolunay",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Anadolu'da gömülü hazinelerin sahipsiz olmadığına inanılır. Onlar tılsımlanmıştır.",
+      "prompt": "An old clay jar half buried in dark soil with a glint of gold coins, roots wrapped around it, lantern light",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Divriği ve Yıldızeli'nde anlatılana göre defineyi cinler korur. Yaklaşanı çarparlar.",
+      "prompt": "Two men's silhouettes digging at night seen from far behind, a tall shapeless shadow standing among the rocks above them",
+      "sis": 0.35
+    },
+    {
+      "text": "Bu yüzden dolunay gecelerinde kazı yapılmaz. Yıldızeli'nde bir söz daha var: 'Kurban vermezsen başına mutlaka bir iş gelir.'",
+      "prompt": "A huge full moon over the bare mountains of Sivas, an abandoned pickaxe beside a dark hole in the ground",
+      "sis": 0.25
+    },
+    {
+      "text": "Isparta efsanelerinde de cinler korudukları hazineyi almak isteyeni çarpar. Malatya'da ise duasını şaşıran bir hocayı tılsımın kendisi çarpmış.",
+      "prompt": "A ruined stone shepherd hut on a rocky Isparta hillside at night, an overturned lantern and a dropped shovel by the door",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Bazen bekçi bir yılandır. Malatya'da anlatılana göre altınlar kaçarken kara bir yılana dönüşüp süzülüp gitmiş.",
+      "prompt": "A black snake gliding out of a crack in an ancient stone wall at night, a few gold coins scattered on the ground",
+      "sis": 0.2
+    },
+    {
+      "text": "Giresun'un Kelete köyünde ise cinlerin hediye ettiği kömür sabah altına dönmüş.",
+      "prompt": "An old wooden water mill in a misty Black Sea forest at dawn, a small pile of coal glowing faintly golden on a stone",
+      "sicak": true,
+      "sis": 0.35
+    },
+    {
+      "text": "Kanıtlanan şu: Bu anlatılar Sivas'tan Giresun'a efsane derlemelerinde kayıtlı. Bugün izinsiz define kazmak ise suç.",
+      "prompt": "Empty dug-up holes on a hillside near ancient ruins at sunrise, abandoned tools, quiet Anatolian landscape",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen dolunayda o toprağı kazar mıydın? Dosya hâlâ açık. Bunu define hayali kuran arkadaşına gönder.",
+      "prompt": "A lantern sitting beside a dark open pit at midnight under a full moon, the light flickering, fog creeping in",
+      "sicak": true,
+      "sis": 0.35
+    }
+  ],
+  "caption": "Toprağın altındaki defineyi kim bekliyor? 🌕⛏️\n\nSivas'tan Giresun'a definecilerin korktuğu cinler, yılanlar ve tılsımlar.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#define",
+    "#cinler",
+    "#anadoluefsaneleri",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

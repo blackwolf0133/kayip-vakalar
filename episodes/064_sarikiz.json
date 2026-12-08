@@ -1,0 +1,66 @@
+{
+  "id": "064",
+  "slug": "sarikiz",
+  "title": "Sarıkız",
+  "seed": 93606,
+  "kanca_yazi": "Babası onu neden dağda bıraktı?",
+  "scenes": [
+    {
+      "text": "Bir baba, kızını neden bir dağın tepesinde tek başına bıraktı? Kaz Dağı bu hikâyeyi yüzyıllardır anlatır.",
+      "prompt": "A young woman's silhouette with long pale hair seen from far behind on a misty mountain summit, a few white geese around her, dusk",
+      "yer": "Kaz Dağı, Balıkesir, Türkiye · Efsane",
+      "sis": 0.4
+    },
+    {
+      "text": "Anlatılana göre Edremit yöresinde sarı saçlı, güzel bir kız yaşarmış. Talipleri geri çevirmiş.",
+      "prompt": "An old Aegean village of stone houses among olive trees at sunset, the bay of Edremit far below",
+      "sicak": true,
+      "sis": 0.15
+    },
+    {
+      "text": "Bir anlatıda babası hacca gider. O yokken köyde kıza iftira atılır.",
+      "prompt": "Village women whispering in a narrow stone alley at dusk seen from far, their shadows long on the wall, a closed wooden door",
+      "sis": 0.2
+    },
+    {
+      "text": "Babası dönünce kızını kazlarıyla birlikte dağa bırakır. Kız ölmez. Orada yaşar.",
+      "prompt": "A father's silhouette walking away down a steep pine forest path, a girl and white geese left standing at the top in fog",
+      "sis": 0.4
+    },
+    {
+      "text": "Yıllar sonra baba dağa çıkar ve kızını bulur. Ondan abdest suyu ister.",
+      "prompt": "An old man's silhouette climbing a rocky mountain ridge at dawn, a girl's silhouette waiting at the summit, wind and mist",
+      "sis": 0.35
+    },
+    {
+      "text": "Kız elini körfeze uzatır, denizden su getirir. Su tuzludur. Baba o an kızının ermiş olduğunu anlar.",
+      "prompt": "A girl's silhouette on a mountaintop stretching her hand toward a shimmering sea far below, a copper water pail, mystical light",
+      "sis": 0.3
+    },
+    {
+      "text": "Çoğu anlatıda ikisi ayrı tepelerde ölür. Birinin adı Sarıkız Tepesi olur, ötekinin Babadağ.",
+      "prompt": "Two lonely mountain peaks facing each other above a sea of clouds at night, a tiny stone shrine on each summit",
+      "sis": 0.4
+    },
+    {
+      "text": "Kanıtlanan şu: Efsanenin en az altı farklı anlatımı derlendi. Tahtacı Türkmenleri her ağustos tepeye çıkar, kurban keser, taşlara çaput bağlar.",
+      "prompt": "Colorful cloth strips tied to stones and pine branches on a windy mountain summit, candles burning, people's silhouettes far away",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Sen olsan o iftiraya inanır mıydın? Dosya hâlâ açık. Bunu Kaz Dağı'na çıkacak birine gönder.",
+      "prompt": "A misty mountain summit at night with a single candle burning among stones, white geese silhouettes, moonlight",
+      "sicak": true,
+      "sis": 0.4
+    }
+  ],
+  "caption": "Bir baba kızını neden dağda bıraktı? 🏔️🕯️\n\nKaz Dağı'nın en bilinen efsanesi Sarıkız ve her ağustos tepeye çıkanlar.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#sarıkız",
+    "#kazdağları",
+    "#anadoluefsaneleri",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

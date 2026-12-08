@@ -1,0 +1,59 @@
+{
+  "id": "062",
+  "slug": "ceviz_golgesi",
+  "title": "Ceviz Gölgesi",
+  "seed": 93604,
+  "kanca_yazi": "Ceviz ağacının altında neden uyunmaz?",
+  "scenes": [
+    {
+      "text": "Ceviz ağacının altında neden uyunmaz? Köyün yaşlıları küçük çocuğu asla oraya yatırmaz.",
+      "prompt": "A huge old walnut tree casting a deep dark shadow in a quiet Anatolian village field, harsh midday light outside the shade",
+      "yer": "Fethiye, Muğla, Türkiye · Öğle sıcağı",
+      "sis": 0.1
+    },
+    {
+      "text": "Yazın en serin gölge onunkidir. Yaprakları geniş, gölgesi koyu, altı hep sessiz.",
+      "prompt": "Looking up through the dense dark canopy of a walnut tree, thin rays of light, no birds, still air",
+      "sis": 0.15
+    },
+    {
+      "text": "Fethiye'de derlenen inanışa göre ceviz ve incir ağacının altında yatılmaz. Yatana inme iner, ölünceye kadar sakat kalır.",
+      "prompt": "A man's silhouette lying asleep under a giant walnut tree seen from far away, the shadow around him unnaturally dark",
+      "sis": 0.25
+    },
+    {
+      "text": "Çorum köylerinde 'Ceviz ağacının altında uyumak iyi değildir' denir. Balıkesir'de ise 'Uyuşukluk getirir.'",
+      "prompt": "An empty wooden village cradle left under a walnut tree at dusk, a woman's silhouette hurrying toward it from a stone house",
+      "sis": 0.2
+    },
+    {
+      "text": "Halk arasında koyu gölgeli, ıssız ağaçların altı tekin sayılmaz. Çorum'da mezarlık ağaçlarında cin olduğuna inanılır.",
+      "prompt": "Old twisted trees in an Anatolian village cemetery at night, simple tombstones, thick fog and a faint shape between the trunks",
+      "sis": 0.4
+    },
+    {
+      "text": "Giresun Tirebolu'da ise tersine: Zayıf çocuklar ceviz ağacının köklerinin altından geçirilir.",
+      "prompt": "Exposed giant walnut tree roots forming an arch on a green Black Sea hillside, misty morning, a small child's silhouette nearby",
+      "sis": 0.3
+    },
+    {
+      "text": "Kanıtlanan şu: Ceviz toprağa juglon adlı bir madde salar. Bu madde, altında başka bitkilerin büyümesini engeller.",
+      "prompt": "Bare cracked soil beneath a walnut tree where nothing grows, green grass only beyond the edge of its shadow",
+      "sis": 0.1
+    },
+    {
+      "text": "Uyuyanı uyuşturduğu ise kanıtlanmadı. Sen o serin gölgede gözlerini kapatır mıydın? Dosya hâlâ açık. Bunu ağaç altında uyuyan arkadaşına gönder.",
+      "prompt": "The shadow of a walnut tree at sunset stretching long across an empty field toward a village, a lone blanket under the tree",
+      "sicak": true,
+      "sis": 0.2
+    }
+  ],
+  "caption": "Ceviz ağacının altında neden uyunmaz? 🌳🌑\n\nFethiye'den Çorum'a anlatılan inanış ve bilimin ceviz ağacı hakkında kanıtladığı tek şey.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#cevizağacı",
+    "#batılinançlar",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

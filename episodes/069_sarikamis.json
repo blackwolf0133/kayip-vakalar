@@ -1,0 +1,64 @@
+{
+  "id": "069",
+  "slug": "sarikamis",
+  "title": "Sarıkamış",
+  "seed": 93607,
+  "kanca_yazi": "Bu karın altında kaç asker yatıyor?",
+  "scenes": [
+    {
+      "text": "Bu dağların karı altında kaç asker yatıyor? Kimse tam sayıyı bilmiyor.",
+      "prompt": "Endless snow-covered mountains under a dark storm sky, a long line of tiny soldier silhouettes disappearing into a blizzard",
+      "yer": "Allahuekber Dağları, Kars, Türkiye · 1914",
+      "sis": 0.4
+    },
+    {
+      "text": "22 Aralık 1914. Osmanlı ordusu Sarıkamış'taki Rus kuvvetlerini kuşatmak için yola çıkar.",
+      "prompt": "Ottoman soldiers in long coats seen from behind marching through deep snow in a pine forest, heavy snowfall",
+      "sis": 0.35
+    },
+    {
+      "text": "Önlerinde yaklaşık 3 bin metrelik Allahuekber Dağları vardır. Tırmanış saatlerce sürer.",
+      "prompt": "A steep snowy mountain slope at night, soldier silhouettes climbing in single file, wind blowing snow",
+      "sis": 0.45
+    },
+    {
+      "text": "Soğuk eksi 30 dereceyi bulur. Kışlık giysileri taşıyan gemiler Karadeniz'de batırılmıştır.",
+      "prompt": "A frozen mountain pass in a snow storm, a few soldier silhouettes huddled around a tiny dying fire",
+      "sicak": true,
+      "sis": 0.4
+    },
+    {
+      "text": "Yorgunluktan düşenler karda kalır. Bir kolordunun yirmi bini aşan askeri, on günde birkaç yüze iner.",
+      "prompt": "Empty snowy mountainside at dusk, abandoned rifles half buried in snow, footprints fading in the wind",
+      "sis": 0.45
+    },
+    {
+      "text": "Bir subayın hatırasında askerler silahlarına sarılmış, kıvrılmış yatar. Kar, üstlerini kefen gibi örter.",
+      "prompt": "A vast silent snowfield at night under a pale moon, soft mounds of snow among pine trees, no people visible",
+      "sis": 0.4
+    },
+    {
+      "text": "Kayıplar hâlâ tartışmalı. Tahminler 23 binden 60 bine uzanır. Yaygın 90 bin rakamını tarihçiler abartılı bulur.",
+      "prompt": "Snow-covered pine forest in Sarıkamış at dawn, cold blue light, silent",
+      "sis": 0.3
+    },
+    {
+      "text": "Kanıtlanan şu: Binlerce asker çatışmada değil, soğukta öldü. Her ocak binlerce kişi onların anısına karda yürür.",
+      "prompt": "Thousands of people's silhouettes walking through deep snow in a long line toward a mountain at sunrise, flags in the wind",
+      "sis": 0.25
+    },
+    {
+      "text": "Sen o gece o dağı aşabilir miydin? Dosya hâlâ açık. Bunu Sarıkamış yürüyüşüne katılmak isteyen birine gönder.",
+      "prompt": "A lone soldier silhouette standing on a snowy ridge at night looking at a distant village light, snowfall",
+      "sis": 0.4
+    }
+  ],
+  "caption": "Bu dağların karı altında kaç asker yatıyor? ❄️🕯️\n\nSarıkamış'ta donarak hayatını kaybeden askerlerimizi saygıyla anıyoruz.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#sarıkamış",
+    "#allahuekberdağları",
+    "#tarih",
+    "#şehitlerimiz",
+    "#kayıpvakalar"
+  ]
+}

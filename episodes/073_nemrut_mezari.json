@@ -1,0 +1,66 @@
+{
+  "id": "073",
+  "slug": "nemrut_mezari",
+  "title": "Nemrut'un Mezarı",
+  "seed": 93608,
+  "kanca_yazi": "Bu dağın içinde bir kral mı yatıyor?",
+  "scenes": [
+    {
+      "text": "Bu dağın tepesindeki taş yığınının altında bir kral mı yatıyor? İki bin yıldır kimse içine giremedi.",
+      "prompt": "A huge cone-shaped mound of broken stones on a bare mountain summit at night, giant stone heads on the ground in front, starry sky",
+      "yer": "Nemrut Dağı, Adıyaman, Türkiye · MÖ 1. yüzyıl",
+      "sis": 0.2
+    },
+    {
+      "text": "Kommagene Kralı Birinci Antiokhos, 2 bin metreyi aşan bir zirveye kendi anıtını yaptırdı.",
+      "prompt": "Ancient workers' silhouettes carrying stones up a barren mountain at sunset, a half-built stone mound at the top",
+      "sicak": true,
+      "sis": 0.15
+    },
+    {
+      "text": "Tepeye kırık taşlardan 50 metrelik bir tümülüs yığıldı. Önüne dokuz metrelik tanrı heykelleri dikildi.",
+      "prompt": "Colossal seated stone statues on a mountain terrace in front of a giant stone mound, dramatic dusk light",
+      "sis": 0.15
+    },
+    {
+      "text": "Yüzyıllar içinde dev başlar gövdelerden koptu. Bugün insan boyunu aşan başlar yerde duruyor.",
+      "prompt": "Giant ancient stone heads lying on the ground of a mountaintop at dawn, long shadows, a lone visitor's tiny silhouette far away",
+      "sis": 0.2
+    },
+    {
+      "text": "1881'de Alman mühendis Karl Sester burayı bilim dünyasına duyurdu.",
+      "prompt": "A 19th century traveler's silhouette with a mule climbing a rocky mountain path toward a stone mound, wind and dust",
+      "sis": 0.2
+    },
+    {
+      "text": "1950'lerde Amerikalı arkeolog Theresa Goell yaklaşık yirmi yıl mezar odasını aradı. Kazdığı tüneller hep ana kayaya çarptı.",
+      "prompt": "A narrow excavation tunnel dug into a mound of loose stones, lit by a single oil lamp, solid bedrock at the end",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Patlamalı ölçümler, manyetik taramalar denendi. Bir sinyal bulundu. Sondaj yapınca altından demirli kaya çıktı.",
+      "prompt": "A mountain mound at night with small survey lights scattered across it, a drilling rig silhouette, cold wind",
+      "sis": 0.2
+    },
+    {
+      "text": "Kanıtlanan şu: Mezar odası hiç bulunamadı. Kralın orada olup olmadığı bile kesin değil.",
+      "prompt": "The stone mound of Nemrut under a sea of stars, silent, giant stone heads in shadow",
+      "sis": 0.2
+    },
+    {
+      "text": "Sen o taş yığınının içinde ne olduğunu bilmek ister miydin? Dosya hâlâ açık. Bunu Nemrut'ta gün doğumunu izlemek isteyen birine gönder.",
+      "prompt": "Sunrise over a mountaintop with giant stone heads facing the light, a few silhouettes watching from far away",
+      "sicak": true,
+      "sis": 0.15
+    }
+  ],
+  "caption": "Bu dağın içinde bir kral mı yatıyor? 🏔️🗿\n\nNemrut'taki dev taş yığınının altında iki bin yıldır aranan mezar.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#nemrutdağı",
+    "#adıyaman",
+    "#tarihigizemler",
+    "#gizemliolaylar",
+    "#kayıpvakalar"
+  ]
+}

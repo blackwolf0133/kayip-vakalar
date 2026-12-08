@@ -1,0 +1,61 @@
+{
+  "id": "060",
+  "slug": "vakitsiz_horoz",
+  "title": "Vakitsiz Horoz",
+  "seed": 93602,
+  "kanca_yazi": "Akşam öten horoz neden kesilir?",
+  "scenes": [
+    {
+      "text": "Horoz vakitsiz öterse neden hemen kesilir? Köyde o sesi duyan herkes bir an susar.",
+      "prompt": "A rooster silhouette on a wooden fence of an Anatolian village at dusk, dark red sky, stone houses behind, eerie stillness",
+      "yer": "Çorum, Türkiye · Akşam",
+      "sis": 0.2
+    },
+    {
+      "text": "Horozun ötüşü sabahı haber verir. Halk arasında sabah ezanıyla bir tutulur. Ama akşam öterse iş değişir.",
+      "prompt": "A crescent-topped village mosque minaret at dawn far in the distance, a rooster on a stone wall in the foreground",
+      "sis": 0.15
+    },
+    {
+      "text": "Çorum'un İskilip, Kargı ve Küre köylerinde vakitsiz öten horoz kesilir. Van Gölü çevresinde de başı kesilir.",
+      "prompt": "A dark wooden henhouse in an Anatolian village at night, a lantern hanging by the door, hens asleep in shadows",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Muğla'daki Alevi Türkmenler arasında inanılır ki horoz vakitsiz öterse birisi ölür.",
+      "prompt": "An old stone village house at night with a single lit window, a rooster silhouette on the roof against the moon",
+      "sis": 0.25
+    },
+    {
+      "text": "Tavuk horoz gibi öterse daha çok korkulur. Anlatılana göre hemen kesilmezse o evden bir cenaze çıkar.",
+      "prompt": "A hen standing alone on the threshold of an old wooden house door at night, the house dark inside, cold moonlight",
+      "sis": 0.3
+    },
+    {
+      "text": "Bu inanış bugün de yaşıyor. 2022'de Mardin Mazıdağı'nda horoz gibi öten bir tavuk için komşular 'Kesin' dedi. Aile kesmedi.",
+      "prompt": "A stone courtyard in a southeastern Turkish village at sunset, a single hen among clay pots, silhouettes of neighbors far away",
+      "sicak": true,
+      "sis": 0.1
+    },
+    {
+      "text": "Kanıtlanan şu: Bu inanış Çorum'dan Muğla'ya, Van'dan Mardin'e kayıtlı. TDV İslam Ansiklopedisi ise böyle uğursuzluk inançlarını temelsiz sayar.",
+      "prompt": "An Anatolian village at first light, smoke rising from chimneys, a rooster crowing on a hay pile",
+      "sis": 0.15
+    },
+    {
+      "text": "Gece kümesten bir ötüş duysan yerinden kalkar mıydın? Dosya hâlâ açık. Bunu tavuk besleyen birine gönder.",
+      "prompt": "A henhouse door slightly ajar at midnight, darkness inside, a lantern on the ground outside, faint fog",
+      "sicak": true,
+      "sis": 0.3
+    }
+  ],
+  "caption": "Akşam öten horoz neden kesilir? 🐓🌑\n\nÇorum'dan Muğla'ya, vakitsiz ötüşün neden ölüm habercisi sayıldığını anlatıyoruz.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#vakitsizhoroz",
+    "#batılinançlar",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}
