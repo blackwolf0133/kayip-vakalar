@@ -1,0 +1,68 @@
+{
+  "id": "065",
+  "slug": "uyandirilan",
+  "title": "Uyandırılan",
+  "seed": 93701,
+  "kanca_yazi": "Cenaze yıkanırken uyuyanı neden uyandırırlar?",
+  "scenes": [
+    {
+      "text": "Cenaze yıkanırken evde uyuyanı neden hemen uyandırırlar? Komşu evlerde uyuyanlar bile kaldırılır.",
+      "prompt": "A dark Anatolian village bedroom before dawn, a sleeping figure under a thick quilt seen from behind, a hand-held oil lamp approaching through the doorway",
+      "yer": "Anadolu, Türkiye · Cenaze sabahı",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Anadolu'da biri ölünce ev bir anda değişir. Ölü, evin kimsenin ayak basmadığı bir köşesinde yıkanır.",
+      "prompt": "A quiet corner of an old stone village house at dawn, an empty wooden bench under a small window, a copper water jug on the floor, dim light",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Suyun ısıtıldığı kazan, yıkamadan sonra ters çevrilir. Halk arasında, ruh eve geri dönmesin diye yapıldığı anlatılır.",
+      "prompt": "A large blackened copper cauldron turned upside down beside a dying wood fire in a stone courtyard at dawn, thin smoke rising",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Ama en ürpertici kural uykuyla ilgili. Eski Türk geleneklerinde uykuya küçük ölüm denirdi.",
+      "prompt": "Several village houses at night with dark windows, one faint lamp glowing, a cold mist drifting low between the stone walls",
+      "sis": 0.4
+    },
+    {
+      "text": "Halk arasında inanılır ki ölüm o evde dolaşırken, küçük ölümde olan uyuyanın üstüne çöker.",
+      "prompt": "A long dark shadow stretching across the floor of a dim village room toward a sleeping figure's quilt, no clear shape, moonlight from a small window",
+      "sis": 0.4
+    },
+    {
+      "text": "Bu yüzden cenaze evden çıkarken uyuyan çocuklar ve hamile kadınlar özellikle uyandırılır.",
+      "prompt": "Silhouette of a woman from behind gently waking a child on a floor mattress in a dark village room, oil lamp light",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Cenaze çıkar çıkmaz ev süpürülür. Evdeki kaplarda bekleyen sular boşaltılır.",
+      "prompt": "A worn broom resting against a stone doorway at dawn, water poured from a clay jug onto dusty ground, nobody's face visible",
+      "sis": 0.25
+    },
+    {
+      "text": "Kanıtlanan şu: Bu âdetler halkbilimi derlemelerinde kayıtlı. Hepsi aynı amaca dayanır: Yaşayanı ölümün etkisinden korumak.",
+      "prompt": "An Anatolian village at sunrise, a small mosque with a crescent on its minaret in the distance, smoke from chimneys, calm light",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen o sabah o evde gözünü kapatabilir miydin? Dosya hâlâ açık. Bunu uykusu ağır arkadaşına gönder.",
+      "prompt": "An empty village bed with a thrown-back quilt in a dark room, a lamp flickering on the windowsill, curtain moving in the wind",
+      "sicak": true,
+      "sis": 0.3
+    }
+  ],
+  "caption": "Cenaze yıkanırken uyuyanı neden uyandırırlar? 🕯️\n\nAnadolu'da uykuya 'küçük ölüm' denir. Cenaze evinde kimse uyutulmaz.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#cenazeâdetleri",
+    "#küçükölüm",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

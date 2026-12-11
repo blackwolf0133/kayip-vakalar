@@ -1,0 +1,64 @@
+{
+  "id": "071",
+  "slug": "ahura",
+  "title": "Ahura",
+  "seed": 93706,
+  "kanca_yazi": "Bu köy bir günde nasıl yok oldu?",
+  "scenes": [
+    {
+      "text": "Rivayete göre Nuh'un ilk asmayı diktiği köy, bir yaz günü nasıl yok oldu?",
+      "prompt": "A small stone village on the steep northern slope of a huge snow-capped volcano at sunset, vineyards on terraces, a deep gorge above it",
+      "yer": "Ağrı Dağı, Iğdır, Türkiye · 1840",
+      "sis": 0.25
+    },
+    {
+      "text": "Ağrı Dağı'nın kuzey yamacı. Köyün adı Ahura'ydı. Bugün yerinde Yenidoğan köyü var.",
+      "prompt": "A vast volcanic mountainside with a high valley, a tiny cluster of houses dwarfed by the peak, clouds drifting below the summit",
+      "sis": 0.3
+    },
+    {
+      "text": "Anlatılana göre Nuh tufandan sonra ilk asmayı burada dikti. Bazıları köyün adını 'asma dikti' diye yorumladı.",
+      "prompt": "Ancient twisted grapevines on a rocky mountain slope at dusk, the great snowy peak looming behind, mist",
+      "sis": 0.3
+    },
+    {
+      "text": "1829'da zirveye ilk kayıtlı tırmanış bu köyden başladı.",
+      "prompt": "A small group of climbers seen from far behind with walking poles ascending a snowy slope toward a towering summit, 19th century",
+      "sis": 0.25
+    },
+    {
+      "text": "2 Temmuz 1840. Toprak sarsıldı. Dağın yamacından kopan kaya, buz ve çamur, vadiden aşağı aktı.",
+      "prompt": "A massive avalanche of rock, ice and mud pouring down a steep mountain gorge, dust clouds rising, dramatic dusk light",
+      "sis": 0.4
+    },
+    {
+      "text": "Birkaç dakika içinde köy, bağları ve eski manastırı ile birlikte çamurun altında kaldı.",
+      "prompt": "A mountain valley buried under a vast grey mudflow, scattered broken stones, dust hanging in the air, no people",
+      "sis": 0.4
+    },
+    {
+      "text": "Yaklaşık 1900 kişi hayatını kaybetti. Kurtulan 110 kadar kişiden biri o an kilometrelerce uzakta, bahçesindeydi.",
+      "prompt": "A lone villager silhouette from behind standing in an orchard far away, staring at a huge dust cloud rising from the mountain",
+      "sis": 0.35
+    },
+    {
+      "text": "Kanıtlanan şu: Bilim insanlarına göre deprem, buzulu ve kayaları dev bir çamur akıntısına çevirdi. Yerinde bugün derin bir yarık var.",
+      "prompt": "A deep scarred gorge cutting into the flank of the snowy volcano at dawn, quiet and immense",
+      "sis": 0.2
+    },
+    {
+      "text": "Sen o dağın eteğinde bir gece geçirir miydin? Dosya hâlâ açık. Bunu Ağrı Dağı'na tırmanmak isteyen arkadaşına gönder.",
+      "prompt": "The great snowy volcano under a starry night sky, a single campfire glowing at its foot, wind blowing snow off the summit",
+      "sicak": true,
+      "sis": 0.3
+    }
+  ],
+  "caption": "Bu köy bir günde nasıl yok oldu? ⛰️\n\nAğrı Dağı'nın yamacındaki Ahura: Rivayete göre Nuh'un bağı, 1840'ta bir çamur selinin altında kaldı.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#ağrıdağı",
+    "#ahura",
+    "#gizemliolaylar",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

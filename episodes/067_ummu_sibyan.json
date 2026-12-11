@@ -1,0 +1,69 @@
+{
+  "id": "067",
+  "slug": "ummu_sibyan",
+  "title": "Ümmüsıbyan",
+  "seed": 93703,
+  "kanca_yazi": "Bebeklerin peşindeki o varlığın adı ne?",
+  "scenes": [
+    {
+      "text": "Anadolu'da doğmamış bebeklerin peşine düştüğüne inanılan o varlığın adı ne? Adını yüksek sesle söyleyen azdır.",
+      "prompt": "A wooden cradle in a dark Anatolian village room, a thin shadow falling across it from the doorway, a single candle, nothing clearly visible",
+      "yer": "Sinop, Türkiye · Rivayet",
+      "sicak": true,
+      "sis": 0.35
+    },
+    {
+      "text": "Adı Ümmüsıbyan. Sinop'tan Karaman'a, Anadolu'nun büyük bölümünde ondan korkulur.",
+      "prompt": "A misty Black Sea coastal village at night, wooden houses on a slope, a single lit window, dark sea beyond",
+      "sicak": true,
+      "sis": 0.35
+    },
+    {
+      "text": "Halk arasında bir tür cin olduğuna inanılır. Dişidir, lohusalara ve yeni doğan bebeklere zarar verir.",
+      "prompt": "A young mother's silhouette from behind holding a swaddled baby beside a dark window, a vague tall shadow on the wall behind her",
+      "sicak": true,
+      "sis": 0.4
+    },
+    {
+      "text": "Al karısının akrabası sayılır. Ama Al kırk günle yetinirken, Ümmüsıbyan doğumdan önce başlar.",
+      "prompt": "An old stone house at night with a red cloth tied on the door, wind moving the cloth, moonlight on the snow",
+      "sis": 0.35
+    },
+    {
+      "text": "Anadolu'da yazıldığı tahmin edilen eski bir el yazmasında 366 kılığa girebildiği, 12 adı olduğu anlatılır.",
+      "prompt": "An old handwritten manuscript lying open on a wooden table by candlelight, pages blank and aged, dark room",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Aynı yazmaya göre yeni doğmuş çocuğun kulağına bağırarak canını alır.",
+      "prompt": "An empty cradle rocking slightly on its own in a dark room, a curtain blowing inward from an open window, cold blue moonlight",
+      "sis": 0.4
+    },
+    {
+      "text": "Bu yüzden muska yazdırılır. Anne doğumdan önce aile ocağına götürülür, doğumdan sonra bebekle yeniden gider.",
+      "prompt": "A woman's silhouette carrying a swaddled baby along a mountain path toward a small stone house with smoke from its chimney at dusk",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Kanıtlanan şu: Eski tıp kitaplarında Ümmüsıbyan bir çocuk hastalığının adıydı. Bugün bunun epilepsi olduğu biliniyor.",
+      "prompt": "A quiet village room at dawn, a sleeping baby's cradle bathed in soft morning light, calm and safe",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen gece boş beşiğin sallandığını görsen yaklaşır mıydın? Dosya hâlâ açık. Bunu yeni anne olan birine gönder.",
+      "prompt": "A wooden cradle at the end of a dark hallway lit by a single candle, the cradle slightly tilted, long shadows",
+      "sicak": true,
+      "sis": 0.3
+    }
+  ],
+  "caption": "Bebeklerin peşindeki o varlığın adı ne? 👶🌑\n\nÜmmüsıbyan: Anadolu'da Al karısından da eski bir korku.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#ümmüsıbyan",
+    "#alkarısı",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

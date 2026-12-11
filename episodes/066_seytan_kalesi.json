@@ -1,0 +1,64 @@
+{
+  "id": "066",
+  "slug": "seytan_kalesi",
+  "title": "Şeytan Kalesi",
+  "seed": 93704,
+  "kanca_yazi": "Bu kaleye neden Şeytan Kalesi dediler?",
+  "scenes": [
+    {
+      "text": "Bu kaleye neden Şeytan Kalesi dediler? Ve onu böyle bir yere kim, nasıl yaptı?",
+      "prompt": "A ruined stone fortress perched on a sheer rock spur in the middle of a deep dark canyon at dusk, cold wind, storm clouds",
+      "yer": "Çıldır, Ardahan, Türkiye · Orta Çağ",
+      "sis": 0.3
+    },
+    {
+      "text": "Ardahan'ın Çıldır ilçesi. Yıldırımtepe köyünün yakınında, Karaçay Kanyonu'nun tam ortasında sarp bir kaya yükselir.",
+      "prompt": "A remote snowy high plateau village with flat-roofed stone houses, a deep canyon cutting through the land beyond, grey sky",
+      "sis": 0.3
+    },
+    {
+      "text": "Kalenin üç yanı uçurum. Kayaların kendisi, duvarları kadar korur onu.",
+      "prompt": "Looking down from the edge of a dizzying cliff into a narrow canyon, a river glinting far below, ruined walls on the rock opposite",
+      "sis": 0.3
+    },
+    {
+      "text": "Kim yaptırdı, ne zaman yapıldı, kimse kesin bilmiyor. Bazıları Urartulara kadar uzandığını düşünüyor.",
+      "prompt": "Ancient weathered stone walls merging with the natural rock on a cliff top, lichen, low fog sliding through the gaps",
+      "sis": 0.35
+    },
+    {
+      "text": "İçinde yağmur suyunu toplayan yuvarlak bir sarnıç ve dar, açılı bir giriş var. Yabancı hiç kolay giremez.",
+      "prompt": "A round stone cistern inside a ruined fortress at dusk, dark water at the bottom, a narrow angled stone passage beyond",
+      "sis": 0.3
+    },
+    {
+      "text": "Gürcüce adı Kajis Tsikhe. Bu ad zamanla Türkçeye Şeytan Kalesi diye geçti.",
+      "prompt": "The fortress silhouette against a blood-orange sunset sky above the canyon, crows circling, deep shadows in the gorge",
+      "sis": 0.3
+    },
+    {
+      "text": "Anlatılana göre bölgede bir zamanlar bir şeytan ya da kötü bir ruh görüldü. Bu inanç köylerde hâlâ yaşıyor.",
+      "prompt": "A tall indistinct dark figure barely visible in the mist on the ruined ramparts at night, only an outline, moonlight",
+      "sis": 0.45
+    },
+    {
+      "text": "Kanıtlanan şu: Kale yüzyıllar boyunca el değiştirdi. Ama hiçbir kayıt adın neden şeytan olduğunu açıklamıyor.",
+      "prompt": "The canyon and fortress at dawn under fresh snow, quiet and vast, a thin river winding below",
+      "sis": 0.2
+    },
+    {
+      "text": "Sen gece o kayalığa tek başına tırmanır mıydın? Dosya hâlâ açık. Bunu kaleleri gezmeye bayılan arkadaşına gönder.",
+      "prompt": "A narrow footpath winding up toward the dark fortress on its rock at night, a lantern left on a stone halfway up, wind",
+      "sicak": true,
+      "sis": 0.35
+    }
+  ],
+  "caption": "Bu kaleye neden Şeytan Kalesi dediler? 🏰\n\nArdahan'da kanyonun ortasındaki kale: Yapanı bilinmiyor, adı hâlâ fısıltıyla anılıyor.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#şeytankalesi",
+    "#ardahan",
+    "#lanetliyerler",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

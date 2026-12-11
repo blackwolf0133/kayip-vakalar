@@ -1,0 +1,71 @@
+{
+  "id": "068",
+  "slug": "sondurulmeyen_lamba",
+  "title": "Söndürülmeyen Lamba",
+  "seed": 93702,
+  "kanca_yazi": "Ölünün lambası neden kırk gece yanar?",
+  "scenes": [
+    {
+      "text": "Ölünün odasındaki lamba neden kırk gece söndürülmez? Gece yarısı kimse o düğmeye dokunmaz.",
+      "prompt": "An empty village room at night with a neatly made bed and a single oil lamp burning on a shelf, the window black, nobody inside",
+      "yer": "Konya, Türkiye · Kırk gece",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Anadolu'nun pek çok yerinde biri ölünce evindeki ışık açık bırakılır. Kimi yerde üç gece, kimi yerde yedi, kimi yerde kırk.",
+      "prompt": "A row of village houses at night, all windows dark except one glowing with warm lamplight, snow on the flat roofs",
+      "sicak": true,
+      "sis": 0.35
+    },
+    {
+      "text": "Amasya'da bu süre dokuz gündür. Konya'da yapılan derlemelerde ise sebep açıkça söylenir.",
+      "prompt": "A narrow old street of wooden Ottoman houses by a river at night, one upper window softly lit, mist over the water",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Anlatılana göre ölünün ruhu kırk gece boyunca kendi odasına gelir. Odayı karanlık bulmasın diye lamba yanar.",
+      "prompt": "A faint pale glow standing near the doorway of a lamplit room, no shape or face, the lamp flame bending as if from a draft",
+      "sicak": true,
+      "sis": 0.4
+    },
+    {
+      "text": "Bu inanç sadece Anadolu'da değil. Kazaklar kırk gün boyunca cenaze evinin ışığını söndürmez.",
+      "prompt": "A felt yurt on a dark steppe at night with warm light leaking from its door, endless empty grassland under stars",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Özbekler kırk gün mum yakar. Onlara göre ruh eve bir kelebek kılığında döner.",
+      "prompt": "A single pale moth fluttering around a candle flame on a windowsill in a dark room, the night outside pressing on the glass",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Bugün bazı mezarların başında bile gece lamba yanıyor. Gece geçenler onu görünce irkiliyor.",
+      "prompt": "A quiet Anatolian cemetery at night with simple stone markers, one small lamp glowing on a single grave, cypress silhouettes",
+      "sicak": true,
+      "sis": 0.4
+    },
+    {
+      "text": "Kanıtlanan şu: Araştırmacılar ışık âdetini İslam öncesine, ölüyü kötü ruhlardan koruma inancına bağlıyor.",
+      "prompt": "An old village house at dawn, the oil lamp in the window finally burned out, pale blue morning light on the stones",
+      "sis": 0.2
+    },
+    {
+      "text": "Sen kırkıncı gece o lambayı söndürebilir miydin? Dosya hâlâ açık. Bunu geceleri ışığı açık uyuyan arkadaşına gönder.",
+      "prompt": "A hand silhouette hovering near a small oil lamp flame in a dark room, the flame trembling, deep shadows on the walls",
+      "sicak": true,
+      "sis": 0.3
+    }
+  ],
+  "caption": "Ölünün lambası neden kırk gece yanar? 🕯️\n\nKonya'dan Orta Asya'ya aynı inanç: Ruh odasına döner, karanlık bulmasın.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#kırkgece",
+    "#ölüevi",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

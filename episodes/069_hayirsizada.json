@@ -1,0 +1,64 @@
+{
+  "id": "069",
+  "slug": "hayirsizada",
+  "title": "Hayırsızada",
+  "seed": 93705,
+  "kanca_yazi": "Bu adanın adı neden Hayırsız?",
+  "scenes": [
+    {
+      "text": "Bu adanın adı neden Hayırsız? Anlatılana göre havlamalar şehirden duyuluyordu.",
+      "prompt": "A small barren rocky island in the dark sea at dusk, no trees, waves breaking on the rocks, distant city lights on the horizon",
+      "yer": "Sivriada, İstanbul, Türkiye · 1910",
+      "sis": 0.35
+    },
+    {
+      "text": "Yıl 1910. İstanbul Şehremini Suphi Bey bir emir verdi: Sokaklardaki bütün köpekler toplanacak.",
+      "prompt": "Old Istanbul street at dawn in 1910, wooden houses and cobblestones, small groups of dogs sleeping under eaves, men in fezzes far away from behind",
+      "sis": 0.25
+    },
+    {
+      "text": "Tahminler 60 ile 80 bin arasında. Köpekler kayıklara doldurulup Marmara'daki Sivriada'ya bırakıldı.",
+      "prompt": "Old wooden boats crossing the grey Sea of Marmara toward a rocky island under a heavy sky, seen from far away",
+      "sis": 0.3
+    },
+    {
+      "text": "Ada çıplak bir kayalıktı. Ne ağaç vardı, ne yiyecek, ne de su.",
+      "prompt": "Bare jagged rocks of a small island under harsh sun, cracked stone, no plants, empty horizon",
+      "sis": 0.2
+    },
+    {
+      "text": "Kaynaklara göre havlamalar günlerce, haftalarca şehre kadar ulaştı. Çoğu köpek o adadan hiç dönemedi.",
+      "prompt": "Istanbul shoreline at night seen from the water, wooden waterfront houses with a few lit windows, the dark island silhouette far out at sea",
+      "sicak": true,
+      "sis": 0.4
+    },
+    {
+      "text": "İki yıl sonra Marmara'da büyük bir deprem oldu. Ardından Balkan Savaşları geldi.",
+      "prompt": "Dark storm clouds over the Sea of Marmara, lightning above a coastal town, rough waves",
+      "sis": 0.35
+    },
+    {
+      "text": "Anlatılana göre halk bu felaketleri köpeklerin ahına bağladı. Adaya o günden sonra Hayırsızada dendi.",
+      "prompt": "An old woman's silhouette from behind standing on a seaside rock at dusk staring at a distant barren island",
+      "sis": 0.35
+    },
+    {
+      "text": "Kanıtlanan şu: Sürgün belgelendi, o yıl bir Fransız dergisi fotoğraflarını bastı. Lanet ise halkın yorumu. 2012'de adaya bir anıt dikildi.",
+      "prompt": "A simple stone monument on a barren island at sunrise, calm sea around it, seagulls in the distance",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen gece o adanın önünden geçerken kulak kabartır mıydın? Dosya hâlâ açık. Bunu sokak hayvanlarını besleyen arkadaşına gönder.",
+      "prompt": "A ferry's deck railing at night with the dark silhouette of a small island passing by, mist on the water, faint moon",
+      "sis": 0.4
+    }
+  ],
+  "caption": "Bu adanın adı neden Hayırsız? 🏝️\n\n1910'da on binlerce köpek bu kayalığa bırakıldı. Halk sonra gelen felaketleri onların ahına bağladı.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#hayırsızada",
+    "#istanbultarihi",
+    "#lanetliyerler",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}
