@@ -1,0 +1,66 @@
+{
+  "id": "078",
+  "slug": "kurt_agzi",
+  "title": "Kurdun Ağzı",
+  "seed": 94106,
+  "kanca_yazi": "Bıçak kapanınca kurdun ağzı kilitlenir mi?",
+  "scenes": [
+    {
+      "text": "Bir bıçağı kapatınca dağdaki kurdun ağzı kilitlenir mi? Anadolu'da buna yürekten inananlar vardı.",
+      "prompt": "An old folding knife half closed in a weathered hand beside an oil lamp, a window behind showing dark snowy mountains at night",
+      "yer": "Eğirdir, Isparta, Türkiye · Yatsıdan sonra",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Akşam olur, sürü döner. Ama bir hayvan eksiktir ve dağda kurt vardır.",
+      "prompt": "A small flock of sheep entering a stone pen at dusk, a shepherd's silhouette from behind looking back at a dark mountain, light snow",
+      "sis": 0.3
+    },
+    {
+      "text": "Yatsıdan sonra dua bilen birine gidilir. Adı bellidir: Kurt ağzı bağlama.",
+      "prompt": "An elderly man's silhouette from behind sitting by a hearth in a village room, two worried villagers standing at the door, lamp light",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Eğirdir'de anlatılana göre açık bıçağa üç kez dua okunur, üflenir. Sonra bıçak yavaşça kapatılır.",
+      "prompt": "Close view of an open folding knife resting on a wooden table, warm breath visible in cold air, flickering oil lamp, dark room",
+      "sicak": true,
+      "sis": 0.35
+    },
+    {
+      "text": "Halk arasında inanılır ki o anda dağdaki kurdun çenesi kilitlenir. Hayvana dokunamaz.",
+      "prompt": "A lone wolf standing still with closed mouth on a snowy ridge at night, glowing moon behind, a lost lamb far below",
+      "sis": 0.35
+    },
+    {
+      "text": "Amasya'da bunun bir de sınırı var. Araya akarsu girerse bağ bozulur, derler.",
+      "prompt": "A black river cutting through a snowy valley at night, wolf tracks stopping at the water's edge, fog over the water",
+      "sis": 0.4
+    },
+    {
+      "text": "Ama asıl kural şudur: Hayvan dönünce bıçak mutlaka açılmalıdır. Yoksa kurt açlıktan ölür, denir.",
+      "prompt": "A closed folding knife tied with knotted string hanging on a nail on a stone wall, moonlight, a distant howling wolf silhouette through the window",
+      "sis": 0.25
+    },
+    {
+      "text": "Kanıtlanan şu: Gelenek Artvin'den Isparta'ya kayıtlı. Araştırmacılar buna benzetme büyüsü diyor; kurdu durdurduğu kanıtlanmadı.",
+      "prompt": "A quiet mountain village under fresh snow at sunrise, sheep grazing near a stone wall, calm light",
+      "sis": 0.15
+    },
+    {
+      "text": "Bıçağı açmayı unutsan, o kurdu düşünür müydün? Dosya hâlâ açık. Bunu köyde hayvanı olan birine gönder.",
+      "prompt": "A forgotten closed knife on a dusty windowsill at night, snow falling outside, two faint eyes shining far away in the dark forest",
+      "sis": 0.35
+    }
+  ],
+  "caption": "Bıçak kapanınca kurdun ağzı kilitlenir mi? 🐺\n\nKurt ağzı bağlama: Hayvan dönünce o bıçağı açmayı sakın unutma.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#kurtağzıbağlama",
+    "#anadolurivayetleri",
+    "#köyhikayeleri",
+    "#halkinanışları",
+    "#kayıpvakalar"
+  ]
+}

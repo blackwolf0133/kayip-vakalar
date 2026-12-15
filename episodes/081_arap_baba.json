@@ -1,0 +1,66 @@
+{
+  "id": "081",
+  "slug": "arap_baba",
+  "title": "Kesilen Baş",
+  "seed": 94108,
+  "kanca_yazi": "Yağmur için bir ölünün başı kesilir mi?",
+  "scenes": [
+    {
+      "text": "Yağmur yağsın diye bir ölünün başını keser miydin? Harput'ta bir kadının bunu yaptığı anlatılır.",
+      "prompt": "An old stone tomb with a small arched door on a barren hill at night, cracked dry earth, a woman's silhouette from behind holding a lantern",
+      "yer": "Harput, Elazığ, Türkiye · 1279",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Elazığ, Harput. 1279'da yapılan bir türbe. İçinde yüzyıllardır Arap Baba denilen biri yatıyor.",
+      "prompt": "A medieval Seljuk stone tomb and small mosque on a rocky hill at dusk, an old fortress ruin in the distance",
+      "sis": 0.3
+    },
+    {
+      "text": "Anlatılana göre büyük bir kuraklık olur. Selvi adında yaşlı bir kadın rüya görür.",
+      "prompt": "Parched cracked fields around an Anatolian hill village under a red sky, a dead tree, wind-blown dust",
+      "sis": 0.25
+    },
+    {
+      "text": "Rüyada yol bellidir: Türbedeki ölünün başını kes, dereye at. Komşuları da ısrar eder.",
+      "prompt": "An old woman's silhouette from behind sitting awake in a dark village room, villagers' shadows crowding the window, oil lamp",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Kadın denileni yapar. Yağmur başlar. Ama bir daha durmaz ve sele döner.",
+      "prompt": "A violent night storm over an Anatolian stone village, a flooded stream roaring down the street, lightning",
+      "sis": 0.3
+    },
+    {
+      "text": "İkinci rüyada ondan başı geri götürmesi istenir. Arar, bulur, türbeye bırakır. Yağmur diner.",
+      "prompt": "A woman's silhouette from behind with a lantern searching along a flooded stream bank at night, rain, a covered bundle in her arms",
+      "sicak": true,
+      "sis": 0.35
+    },
+    {
+      "text": "Kanıtlanan şu: O türbede gerçekten bir mumya var. Başı da bedeninden ayrı.",
+      "prompt": "Interior of an old stone crypt, a long shape fully covered by a green cloth inside a glass case, a single shaft of light, respectful and quiet",
+      "sis": 0.3
+    },
+    {
+      "text": "Ama 2008'de basına yansıyan incelemeye göre boyunda kesik izi yoktu. Baş zamanla ayrılmış olabilir.",
+      "prompt": "An empty stone crypt staircase with a researcher's silhouette from behind holding a lamp, dust in the light beam",
+      "sis": 0.3
+    },
+    {
+      "text": "Öyleyse bu hikâye nereden çıktı? Dosya hâlâ açık. Bunu Elazığlı bir arkadaşına gönder.",
+      "prompt": "The old hilltop tomb at night under gathering rain clouds, its small door slightly open, first raindrops on dry stone",
+      "sis": 0.35
+    }
+  ],
+  "caption": "Yağmur için bir ölünün başı kesilir mi? 🌧️\n\nHarput'taki Arap Baba efsanesi ve 2008'deki incelemenin şaşırtan sonucu.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#harput",
+    "#elazığ",
+    "#arapbaba",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

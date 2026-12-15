@@ -1,0 +1,64 @@
+{
+  "id": "079",
+  "slug": "arkana_bakma",
+  "title": "Arkana Bakma",
+  "seed": 94107,
+  "kanca_yazi": "Mezarlıktan çıkarken neden arkana bakmazsın?",
+  "scenes": [
+    {
+      "text": "Mezarlıktan çıkarken neden arkana bakmazsın? Son duan bitti. Kalabalık dağıldı. Şimdi sadece yürü.",
+      "prompt": "A lone person's silhouette from behind walking out of an old Anatolian cemetery gate at dusk, leaning simple Ottoman Muslim headstones and cypresses, heavy mist",
+      "yer": "Anadolu, Türkiye · Defin sonrası",
+      "sis": 0.45
+    },
+    {
+      "text": "Anadolu'da yaygın bir yasaktır bu. Defin biter, herkes kapıya yürür. Ama kimse dönüp geriye bakmaz.",
+      "prompt": "A line of mourners' silhouettes from behind walking down a hill path away from a cemetery, grey evening sky",
+      "sis": 0.35
+    },
+    {
+      "text": "Çünkü halk arasında o son bakış, yeni bir ölümle ilişkilendirilir. Geride bıraktığını geride bırakırsın.",
+      "prompt": "A dark cemetery path seen over a person's shoulder, the figure's head just starting to turn, dim cypress shadows behind",
+      "sis": 0.4
+    },
+    {
+      "text": "Kurallar mezarın başında başlar. Kürek elden ele verilmez. Yere bırakılır, öteki oradan alır.",
+      "prompt": "An old wooden shovel lying on dark soil between two silhouetted men seen from behind, cemetery at dusk",
+      "sis": 0.3
+    },
+    {
+      "text": "Sebep ürpertici: Ölümün de elden ele geçebileceğine inanılır.",
+      "prompt": "Two hands reaching toward a wooden shovel handle but not touching, long shadows on the earth, cold light",
+      "sis": 0.35
+    },
+    {
+      "text": "Mezarlıktan eve hiçbir eşya götürülmez. Küçük bir taş bile, kuru bir dal bile.",
+      "prompt": "A small pale stone and a dry cypress twig left on top of a low cemetery wall at nightfall, a village light far away",
+      "sis": 0.35
+    },
+    {
+      "text": "Dönen kimseye uğramaz. Eve girmeden elini yüzünü iyice yıkar.",
+      "prompt": "Silhouette of a person from behind washing hands at a stone village fountain at dusk, water glinting, lantern light",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Kanıtlanan şu: Bu yasaklar Anadolu'nun hemen her yerinde kayıtlı. Araştırmacılar kökeninde ölümün bulaşacağı korkusunu görüyor.",
+      "prompt": "An Anatolian village at sunrise beyond a quiet cemetery hill, a small crescent-topped minaret, soft mist",
+      "sis": 0.2
+    },
+    {
+      "text": "Arkandan biri adını söylese, dönüp bakar mıydın? Dosya hâlâ açık. Bunu mezarlık yolundan geçen birine gönder.",
+      "prompt": "A person's silhouette frozen mid-step on a dark path outside a cemetery gate at night, an indistinct shadow far behind in the fog",
+      "sis": 0.5
+    }
+  ],
+  "caption": "Mezarlıktan çıkarken neden arkana bakmazsın? 🌫️\n\nElden ele verilmeyen kürek, eve götürülmeyen taş ve o son bakış.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#mezarlık",
+    "#cenazeâdetleri",
+    "#korkuhikayeleri",
+    "#anadoluinanışları",
+    "#kayıpvakalar"
+  ]
+}

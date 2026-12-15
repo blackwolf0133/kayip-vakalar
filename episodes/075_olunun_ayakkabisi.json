@@ -1,0 +1,64 @@
+{
+  "id": "075",
+  "slug": "olunun_ayakkabisi",
+  "title": "Ölünün Ayakkabısı",
+  "seed": 94103,
+  "kanca_yazi": "Ölünün ayakkabısı neden kapıya konur?",
+  "scenes": [
+    {
+      "text": "Ölünün ayakkabısı neden kapının önüne konur? Çünkü o gece geri gelebileceğine inanılır.",
+      "prompt": "A pair of worn old leather shoes standing alone on a stone doorstep at night, a dark wooden village door behind, pale moonlight, low mist",
+      "yer": "Kaman, Kırşehir, Türkiye · Cenaze gecesi",
+      "sis": 0.35
+    },
+    {
+      "text": "Kırşehir Kaman'da biri öldüğünde ayakkabılar dışarı çıkarılır ve ters çevrilir.",
+      "prompt": "A pair of old shoes turned upside down on a stone threshold at dusk, an Anatolian village house with a dim window",
+      "sis": 0.3
+    },
+    {
+      "text": "Orada anlatılana göre ruhlar gelir ve o ayakkabıları alıp gider.",
+      "prompt": "A narrow village lane at night, faint footprints in the dust leading away from a doorstep into thick mist, nobody visible",
+      "sis": 0.45
+    },
+    {
+      "text": "Halk arasında inanılır ki ayakkabı akşamdan eşiğin dışına konmazsa, ölü o gece eve döner.",
+      "prompt": "View from inside a dark village room toward a closed wooden door, a thin line of cold light beneath it and the shadow of two feet",
+      "sis": 0.3
+    },
+    {
+      "text": "Samsun'da da acele edilir. Ayakkabılar, gece olmadan dışarı atılır.",
+      "prompt": "Silhouette of an old man from behind placing shoes outside a wooden house at sunset, dark green Black Sea hills, heavy clouds",
+      "sis": 0.3
+    },
+    {
+      "text": "Aydın'da ise taziyeye gidenlerin ayakkabıları düzeltilmez. Düzeltilirse başka birinin öleceğine inanılır.",
+      "prompt": "Dozens of scattered shoes in disorder in front of a village house doorway at night, warm light from the open door",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Ama bu âdetin sessiz bir yüzü de var. Siirt ve Diyarbakır'da ayakkabı, ihtiyacı olan alsın diye bırakılır.",
+      "prompt": "A humble traveller's silhouette from behind stopping before a pair of shoes on a stone doorstep in an old basalt stone street, dawn",
+      "sis": 0.2
+    },
+    {
+      "text": "Kanıtlanan şu: Bu âdetler folklor çalışmalarında kayıtlı. Geri dönen bir ölü ise hiçbir kayıtta kanıtlanmadı.",
+      "prompt": "An Anatolian village at sunrise, an empty clean doorstep, smoke from chimneys, calm light",
+      "sis": 0.15
+    },
+    {
+      "text": "Sabah o ayakkabıların yerinde olmadığını görsen ne düşünürdün? Dosya hâlâ açık. Bunu ayakkabısı hep ters duran arkadaşına gönder.",
+      "prompt": "An empty stone doorstep at dawn, only two dry shoe shaped marks on the wet stone, the wooden door half open, mist",
+      "sis": 0.4
+    }
+  ],
+  "caption": "Ölünün ayakkabısı neden kapıya konur? 👞\n\nKaman'da ters çevrilir, Samsun'da gece olmadan dışarı atılır.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#cenazeâdetleri",
+    "#anadolurivayetleri",
+    "#korkuhikayeleri",
+    "#halkinanışları",
+    "#kayıpvakalar"
+  ]
+}

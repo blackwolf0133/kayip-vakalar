@@ -1,0 +1,68 @@
+{
+  "id": "074",
+  "slug": "acik_makas",
+  "title": "Açık Makas",
+  "seed": 94102,
+  "kanca_yazi": "Makasın ağzı neden açık bırakılmaz?",
+  "scenes": [
+    {
+      "text": "Makasın ağzını neden açık bırakmazlar? Boş yere açıp kapatınca, annen onu elinden neden alırdı?",
+      "prompt": "Large old iron tailor scissors lying wide open on a dark wooden table, an oil lamp behind them casting a long sharp shadow on the wall",
+      "yer": "Tokat, Türkiye · Akşam ezanından sonra",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Çünkü Anadolu'da açık makas iyiye yorulmaz. Kimi evde kavga demektir. Kimi evde çok daha kötüsü.",
+      "prompt": "A dim old Anatolian village room in the evening, empty floor cushions, open iron scissors on a low table, uneasy shadows",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Kültür Bakanlığı'nın derlemesinde açık kalan makas, ölüm habercisi sayılan işaretler arasındadır.",
+      "prompt": "Open scissors on a windowsill at night, moonlight through an old wooden window frame, a bare tree outside",
+      "sis": 0.3
+    },
+    {
+      "text": "Tokat, Amasya, Yozgat ve Çorum'da kural daha serttir: Akşam ezanından sonra evde kumaş kesilmez.",
+      "prompt": "An Anatolian hillside village at dusk, a small mosque with a crescent on its minaret, the last window lights turning on",
+      "sis": 0.3
+    },
+    {
+      "text": "Halk arasında inanılır ki o saatte kumaş kesen, evden birinin kefenini biçiyordur.",
+      "prompt": "Silhouette of a woman from behind sitting by an oil lamp, a long plain white cloth spread over her knees and across the dark floor",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Gerçek kefene de çoğu yerde makas değdirilmez. Kumaş elle yırtılır.",
+      "prompt": "Two hands tearing a plain white cotton cloth in a dark room, dust floating in lamp light, no faces visible",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "Adana'da makasın yerini bıçak alır. Dikerken ipin ucuna düğüm bile atılmaz.",
+      "prompt": "A needle with a loose white thread and a folded white cloth on a wooden chest in a shadowy village room, candle light",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Kanıtlanan şu: Bu yasaklar halkbilimi çalışmalarında kayıtlı. Makasın ölüm getirdiğine dair hiçbir kanıt yok.",
+      "prompt": "Closed old scissors resting on a folded cloth beside a sunlit window in a village house, calm morning light",
+      "sis": 0.1
+    },
+    {
+      "text": "Evindeki makas şu an açık mı, kapalı mı? Dosya hâlâ açık. Bunu evinde dikiş diken birine gönder.",
+      "prompt": "A dark modern kitchen drawer slightly open at night, the tips of scissors glinting inside, a thin strip of light",
+      "sis": 0.3
+    }
+  ],
+  "caption": "Makasın ağzı neden açık bırakılmaz? ✂️\n\nAkşam ezanından sonra kumaş kesmek, Anadolu'da bambaşka bir anlama geliyordu.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#batılinançlar",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#halkinanışları",
+    "#kayıpvakalar"
+  ]
+}

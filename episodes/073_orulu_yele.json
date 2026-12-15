@@ -1,0 +1,67 @@
+{
+  "id": "073",
+  "slug": "orulu_yele",
+  "title": "Örülü Yele",
+  "seed": 94101,
+  "kanca_yazi": "Atın yelesini gece kim ördü?",
+  "scenes": [
+    {
+      "text": "Atın yelesini gece kim ördü? Sabah ahıra giriyorsun. Hayvan ter içinde, yelesi ince ince örülmüş.",
+      "prompt": "Close view of a dark horse's mane woven into many thin braids, steam rising from its wet neck, inside a dim Anatolian stone stable at dawn, a single lantern",
+      "yer": "Ağrı, Türkiye · Rivayet",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Ağrı'dan Isparta'ya, Sivas'tan Adana'ya aynı şey anlatılır. O ahıra gece biri girmiştir.",
+      "prompt": "An isolated stone stable at the edge of an Anatolian mountain village at night, its wooden door slightly ajar, darkness inside, moonlight",
+      "sis": 0.35
+    },
+    {
+      "text": "Halk arasında inanılır ki gelen Alkarısı'dır. Atı ahırdan çıkarır, sabaha kadar koşturur.",
+      "prompt": "A dark horse galloping across a moonlit misty steppe, a vague long-haired shadow barely visible on its back, seen from far away",
+      "sis": 0.4
+    },
+    {
+      "text": "Sonra yelesini örer ve kaybolur. Geriye sadece yorgun bir at kalır.",
+      "prompt": "An exhausted horse standing alone with lowered head in a stone stable, fresh hoof prints in the mud leading from the open door, first blue light",
+      "sis": 0.3
+    },
+    {
+      "text": "Adana'da anlatılan efsanede aile tuzak kurar. Atın sırtına katran sürerler. Gece gelen, ata yapışır kalır.",
+      "prompt": "Silhouettes of two villagers from behind hiding behind hay bales in a dark stable, a clay pot of black tar on the floor, a horse in the gloom, lantern light",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Yakasına bir iğne takılırsa kaçamaz. Anlatılana göre evin işlerini yıllarca, kimseye görünmeden yapar.",
+      "prompt": "A large old iron needle lying on a wooden table beside an oil lamp in a village house, a faint long shadow on the wall behind",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Ağrı'da anlatılana göre bir gün çocukları kandırır. İğneyi çıkarttırır ve yok olur.",
+      "prompt": "A small child's silhouette from behind in a dark doorway, holding out a hand toward a formless shadow in the courtyard mist at dusk",
+      "sis": 0.4
+    },
+    {
+      "text": "Kanıtlanan şu: Bu inanış birçok halkbilimi çalışmasında kayıtlı. Ama yele, hayvan kaşındıkça kendiliğinden de dolanıp düğümlenir.",
+      "prompt": "A calm horse with a tangled windblown mane standing beside a stone wall at sunrise, Anatolian mountains behind, soft light",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen o gece ahırda nöbet tutar mıydın? Dosya hâlâ açık. Bunu atları çok seven birine gönder.",
+      "prompt": "A lantern flickering on a wooden post in a dark stable at night, a horse staring at the half-open door, black darkness outside",
+      "sicak": true,
+      "sis": 0.35
+    }
+  ],
+  "caption": "Atın yelesini gece kim ördü? 🐎\n\nAhırda sabah ter içinde bulunan atlar ve yakasına iğne takılan o gece misafiri.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#alkarısı",
+    "#anadolurivayetleri",
+    "#korkuhikayeleri",
+    "#halkinanışları",
+    "#kayıpvakalar"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "076",
+  "slug": "cinci_hoca",
+  "title": "Cinci Hoca",
+  "seed": 94104,
+  "kanca_yazi": "Padişah saraya neden bir cinci çağırttı?",
+  "scenes": [
+    {
+      "text": "Bir padişahın korkularını dindirmek için saraya neden bir cinci çağırdılar? Üstelik o adam medreseyi bile bitirmemişti.",
+      "prompt": "A robed man in a turban seen from behind walking down a long dark Ottoman palace corridor, a servant's lantern ahead, huge shadows on tiled walls",
+      "yer": "Topkapı Sarayı, İstanbul, Türkiye · 1642",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Sultan İbrahim yıllarca kapalı tutulmuştu. Tahta çıktığında bunalımları dinmiyordu.",
+      "prompt": "A lone robed silhouette from behind sitting in a dark ornate Ottoman chamber, barred window, moonlight on the floor",
+      "sis": 0.3
+    },
+    {
+      "text": "Annesi Kösem Sultan, Hüseyin adında birini çağırttı. Geçimini okuyup üfleyerek sağlıyordu.",
+      "prompt": "Silhouette of a veiled noblewoman from behind in a palace chamber, a kneeling robed man in the shadow across the room, oil lamps",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Anlatılana göre padişah onun okumalarıyla rahatladı. İstanbul ona bir ad taktı: Cinci Hoca.",
+      "prompt": "Thin smoke curling from an incense burner in a dark Ottoman room, two robed silhouettes facing each other, lamp light",
+      "sicak": true,
+      "sis": 0.4
+    },
+    {
+      "text": "Sonrası baş döndürücü. Medreseyi bitirmeyen adam, dört kez Anadolu kazaskeri oldu.",
+      "prompt": "A grand Ottoman council hall seen from the back, rows of turbaned silhouettes, one figure standing above them in shadow",
+      "sicak": true,
+      "sis": 0.25
+    },
+    {
+      "text": "Sultan 1648'de tahttan indirildi. Cinci Hoca'nın evi arandı. Üç bin keseden fazla para bulundu.",
+      "prompt": "Piles of silver coins and heavy leather sacks in a dark stone cellar, copper jugs full of coins, a lantern held by an unseen hand",
+      "sicak": true,
+      "sis": 0.2
+    },
+    {
+      "text": "O para askere dağıtıldı. Halk adını hemen koydu: Cinci akçesi. Aynı yıl kendisi de idam edildi.",
+      "prompt": "Scattered old silver coins on wet cobblestones at dusk in an Ottoman street, janissary silhouettes walking away in the mist",
+      "sis": 0.35
+    },
+    {
+      "text": "Kanıtlanan şu: Makamları da serveti de kayıtlarda. Padişahı iyileştiren bir cin ise hiçbir belgede yok.",
+      "prompt": "An old two-storey Ottoman stone caravanserai courtyard at dawn, empty arches, a stone fountain, quiet light",
+      "sis": 0.2
+    },
+    {
+      "text": "En çaresiz gecende sen kapını ona açar mıydın? Dosya hâlâ açık. Bunu Osmanlı'ya meraklı birine gönder.",
+      "prompt": "A heavy palace door slightly open at night, candle light spilling out, a long robed shadow falling across the threshold",
+      "sicak": true,
+      "sis": 0.35
+    }
+  ],
+  "caption": "Padişah saraya neden bir cinci çağırttı? 🕯️\n\nMedreseyi bitiremeyen bir adamın saraya girişi, serveti ve sonu: Cinci Hoca.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#osmanlıtarihi",
+    "#cincihoca",
+    "#sultanibrahim",
+    "#gizemliolaylar",
+    "#kayıpvakalar"
+  ]
+}

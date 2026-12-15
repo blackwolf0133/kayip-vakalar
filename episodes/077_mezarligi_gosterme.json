@@ -1,0 +1,64 @@
+{
+  "id": "077",
+  "slug": "mezarligi_gosterme",
+  "title": "Mezarlığı Gösterme",
+  "seed": 94105,
+  "kanca_yazi": "Mezarlığı parmakla gösterdin mi hiç?",
+  "scenes": [
+    {
+      "text": "Mezarlığı hiç parmağınla gösterdin mi? Gösterdiysen, biri sana hemen 'Isır o parmağını' demiştir.",
+      "prompt": "A child's small hand pointing from a dark roadside toward an old Anatolian hillside cemetery at dusk, simple weathered Ottoman Muslim headstones, mist",
+      "yer": "Aksaray, Türkiye · Halk inanışı",
+      "sis": 0.4
+    },
+    {
+      "text": "Aksaray'ın Ağaçören ilçesinde bir köyün derlemesinde bile yazar: Mezarlık parmakla gösterilmez, gösterene kızılır.",
+      "prompt": "An old Anatolian cemetery with leaning simple Ottoman Muslim headstones and dark cypress trees on a hill above a stone village, twilight",
+      "sis": 0.35
+    },
+    {
+      "text": "Çünkü halk arasında inanılır ki toprağın altında yatan kişi bunu görür ve sana öfkelenir.",
+      "prompt": "Rows of weathered simple Ottoman Muslim headstones at night, one faint shadow standing between the cypress trees, moonlight",
+      "sis": 0.45
+    },
+    {
+      "text": "Cezası yöreye göre değişir. Kimi yerde parmağın kurur derler. Kimi yerde parmağında yara çıkar.",
+      "prompt": "A hand hidden behind a person's back, seen from behind, on a village path at dusk beside a low cemetery wall",
+      "sis": 0.3
+    },
+    {
+      "text": "Malatya'da büyüyen bir yazar en ağırını hatırlıyor: Parmakla gösterenin ölümü yakındır, denirdi.",
+      "prompt": "Silhouettes of three frightened children from behind on a dirt road, a dark cemetery hill ahead of them under a stormy evening sky",
+      "sis": 0.35
+    },
+    {
+      "text": "İşin tuhafı, aynı yasak binlerce kilometre uzakta, Sibirya'daki Hakas Türklerinde de var.",
+      "prompt": "A vast cold Siberian steppe at dusk with tall ancient standing stones, light snow, a lone rider's silhouette far away",
+      "sis": 0.3
+    },
+    {
+      "text": "Orada tek parmak yetmez. Mezarlığı gösteren, on parmağını birden ısırmalıdır.",
+      "prompt": "Two open hands lit by firelight in front of a dark steppe night, standing stones blurred behind, sparks in the air",
+      "sicak": true,
+      "sis": 0.3
+    },
+    {
+      "text": "Kanıtlanan şu: Yasak iki coğrafyada da kayıtlı. Ama parmağı gerçekten kuruyan birine dair hiçbir kanıt yok.",
+      "prompt": "An old cemetery at sunrise, soft golden light between cypress trees, a small village and a crescent-topped minaret in the distance",
+      "sis": 0.15
+    },
+    {
+      "text": "Peki sen gösterince parmağını ısırdın mı? Dosya hâlâ açık. Bunu çocukken birlikte korktuğun kuzenine gönder.",
+      "prompt": "View through a car window at night toward a dark roadside cemetery, a hand slowly lowering from the glass, rain drops",
+      "sis": 0.35
+    }
+  ],
+  "caption": "Mezarlığı parmakla gösterdin mi hiç? 👉\n\nAynı yasak Aksaray'da da var, Sibirya'da da. Sizin orada ne derlerdi?\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#mezarlık",
+    "#batılinançlar",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}
