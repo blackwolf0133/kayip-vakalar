@@ -1,0 +1,69 @@
+{
+  "id": "094",
+  "slug": "tutankamon",
+  "title": "Firavunun Laneti",
+  "seed": 94206,
+  "kanca_yazi": "Mezara giren herkes öldü mü?",
+  "scenes": [
+    {
+      "text": "Firavunun mezarına giren herkes gerçekten öldü mü? Gazeteler buna yemin ediyordu.",
+      "prompt": "A dark stone staircase descending into an ancient Egyptian tomb entrance cut into a desert cliff at night, a lantern glow at the bottom",
+      "yer": "Krallar Vadisi, Mısır · 1922",
+      "sis": 0.3,
+      "sicak": true
+    },
+    {
+      "text": "Kasım 1922. Howard Carter, Krallar Vadisi'nde genç firavun Tutankamon'un mezarına ulaşır.",
+      "prompt": "1920s archaeologists seen from behind with lanterns in a narrow desert valley of cliffs at dusk",
+      "sis": 0.25,
+      "sicak": true
+    },
+    {
+      "text": "17 Şubat 1923'te mühürler kırılır, mezar odasının kapısı açılır. Kazının parasını veren Lord Carnarvon oradadır.",
+      "prompt": "Silhouettes of men in 1920s clothes before a sealed plastered tomb doorway lit by candles, golden glints in the dark",
+      "sis": 0.3,
+      "sicak": true
+    },
+    {
+      "text": "Birkaç hafta sonra Carnarvon hastalanır. Bir sivrisinek ısırığı, tıraş olurken kesilir ve enfeksiyona döner.",
+      "prompt": "A dim 1920s hotel room with a mosquito net over a bed, a shaving razor and basin on a table, ceiling fan, lamp light",
+      "sis": 0.2,
+      "sicak": true
+    },
+    {
+      "text": "Nisan 1923'te ölür. Gazeteler tek kelimeyi yazar: Lanet. Köpeğinin aynı anda uluyup öldüğü bile yazılır.",
+      "prompt": "A lone dog's silhouette howling on a dark English country lawn under a full moon, a large manor house behind",
+      "sis": 0.35
+    },
+    {
+      "text": "Anlatılana göre mezara dokunan herkes bir bir öldü. Oysa mezarda lanetten söz eden tek bir yazı bulunmadı.",
+      "prompt": "Golden funerary objects and a sealed stone sarcophagus in a dark tomb chamber, dust in lantern light, no faces",
+      "sis": 0.3,
+      "sicak": true
+    },
+    {
+      "text": "Howard Carter ise yaşadı. 1939'a kadar.",
+      "prompt": "An old man's silhouette from behind at a window overlooking a grey 1930s city, rain on the glass",
+      "sis": 0.2
+    },
+    {
+      "text": "Kanıtlanan şu: 2002'de bir araştırmacı, mezar açılırken Mısır'da bulunan 25 Batılıyı inceledi. Ortalama 70 yaşında öldüler. Lanete dair iz yok.",
+      "prompt": "A desert valley of ancient tombs at sunrise, warm light on the cliffs, a few distant visitors seen from behind",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen o mühürlü kapıyı açan ilk kişi olur muydun? Dosya hâlâ açık. Bunu müzede her vitrine yapışan arkadaşına gönder.",
+      "prompt": "A massive sealed tomb door in deep darkness, a thin line of golden light leaking from its edge, dust drifting",
+      "sis": 0.35,
+      "sicak": true
+    }
+  ],
+  "caption": "Firavunun mezarına giren herkes öldü mü? 🏺\n\n1923'te gazeteler 'lanet' yazdı. Yıllar sonra bir araştırma, mezara girenlerin ne zaman öldüğünü tek tek saydı.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#tutankamon",
+    "#firavununlaneti",
+    "#mısır",
+    "#gizemliolaylar",
+    "#kayıpvakalar"
+  ]
+}

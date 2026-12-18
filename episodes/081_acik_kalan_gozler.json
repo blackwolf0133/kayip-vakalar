@@ -1,0 +1,68 @@
+{
+  "id": "081",
+  "slug": "acik_kalan_gozler",
+  "title": "Açık Kalan Gözler",
+  "seed": 94202,
+  "kanca_yazi": "Ölünün gözü neden açık kalır?",
+  "scenes": [
+    {
+      "text": "Ölünün gözü açık kalırsa kimi bekliyordur? Odadaki herkes bir anda susar.",
+      "prompt": "A dim village room lit by one oil lamp, a still figure under a white sheet on a low bed seen from the foot, mourners as dark silhouettes from behind",
+      "yer": "Çorum, Türkiye · Ölüm anı",
+      "sis": 0.3,
+      "sicak": true
+    },
+    {
+      "text": "Anadolu'da biri son nefesini verince ilk iş gözleri kapatılır, çenesi bağlanır.",
+      "prompt": "An elderly woman's hand reaching gently toward a covered figure in candlelight, seen from behind, a woven rug on the wall",
+      "sis": 0.25,
+      "sicak": true
+    },
+    {
+      "text": "Ama bazen göz kapanmaz. İşte o zaman fısıltılar başlar.",
+      "prompt": "Silhouettes of village women whispering in a dark corridor of an old stone house, a door half open onto candlelight",
+      "sis": 0.35,
+      "sicak": true
+    },
+    {
+      "text": "Tekirdağ'da denir ki ölen, bir hasretine kavuşamadan gitmiştir. Gözü dünyada kalmıştır.",
+      "prompt": "An empty window of a village house at dawn looking out over a long dirt road disappearing into fog",
+      "sis": 0.35
+    },
+    {
+      "text": "Kırklareli'de uzaktaki bir yakınını beklediği söylenir. Kastamonu'dan Maraş'a gözler, gözü arkada kalmasın diye kapatılır.",
+      "prompt": "A lone traveler's silhouette far away on a snowy mountain road at dusk, a tiny lit village behind",
+      "sis": 0.3
+    },
+    {
+      "text": "Çorum'da derlenen inanış daha korkutucudur: Göz kapatılmazsa ölü, ardından birini daha götürür.",
+      "prompt": "A dark hallway with two pairs of shoes by a door at night, a long shadow stretching from the room beyond, a single candle",
+      "sis": 0.45,
+      "sicak": true
+    },
+    {
+      "text": "İran'daki Kaşkay Türkleri de benzerini söyler: Gözü açık kalanın evinden yeniden ölü çıkar.",
+      "prompt": "Nomad tents on a cold plateau at night, one tent faintly lit from within, a lone dark figure standing far away",
+      "sis": 0.35
+    },
+    {
+      "text": "Kanıtlanan şu: Bu inanışlar folklor kayıtlarında var. Hekimlere göre ölümden sonra göz kapaklarının açık kalması sık görülen bir durum.",
+      "prompt": "A quiet old cemetery on an Anatolian hill at sunrise, simple weathered Ottoman Muslim headstones, mist between cypress trees",
+      "sis": 0.2
+    },
+    {
+      "text": "Sen o gözleri kapatmaya cesaret eder miydin? Dosya hâlâ açık. Bunu cenaze âdetlerini bilen birine gönder.",
+      "prompt": "Close view of a flickering oil lamp beside a folded white cloth on a wooden floor, deep darkness around, a faint shadow moving on the wall",
+      "sis": 0.4,
+      "sicak": true
+    }
+  ],
+  "caption": "Ölünün gözü açık kalırsa ne demek? 👁️\n\nTekirdağ'da 'hasreti kaldı' denir, Çorum'da ise çok daha korkutucu bir inanış derlenmiş.\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#ölümâdetleri",
+    "#halkinanışları",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

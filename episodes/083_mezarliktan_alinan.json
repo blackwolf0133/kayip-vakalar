@@ -1,0 +1,65 @@
+{
+  "id": "083",
+  "slug": "mezarliktan_alinan",
+  "title": "Mezarlıktan Alınan",
+  "seed": 94204,
+  "kanca_yazi": "Mezarlıktan eve ne götürdün?",
+  "scenes": [
+    {
+      "text": "Mezarlıktan eve bir dal bile götürdün mü? Götürdüysen bu dosya senin için.",
+      "prompt": "A hand holding a small broken branch at the gate of an old Anatolian hillside cemetery at dusk, crooked simple Ottoman Muslim headstones behind, mist",
+      "yer": "Sorgun, Yozgat, Türkiye · Anlatı",
+      "sis": 0.4
+    },
+    {
+      "text": "Yozgat Sorgun'da ve Tokat Niksar'da kural kesindir: Mezarlıktan ağaç kesilmez, en ufak taş bile alınmaz.",
+      "prompt": "Huge ancient trees towering over a village cemetery with leaning weathered headstones, grey evening sky",
+      "sis": 0.35
+    },
+    {
+      "text": "Uymayanın çarpılacağına, sakat kalacağına, hatta öleceğine inanılır.",
+      "prompt": "A man's silhouette stumbling on a dark village path at night, a bundle of firewood fallen at his feet, cemetery trees behind",
+      "sis": 0.45
+    },
+    {
+      "text": "Anlatılana göre Niksar'da biri Bolat Baba'nın yanından odun götürür. Gece rüyasına girilir. Odunlar geri getirilir.",
+      "prompt": "A sleeping man's dark room lit by dying embers, a tall faint shadow standing at the foot of the bed, no clear figure",
+      "sis": 0.45,
+      "sicak": true
+    },
+    {
+      "text": "Silifke'de mezarlıktan eve hiçbir şey getirilmez. O ağacı yakmak, ölünün kemiklerini yakmak gibi görülür.",
+      "prompt": "Firewood burning in a stone hearth of a village house, sparks rising, the dark doorway behind it open to a cemetery hill",
+      "sis": 0.3,
+      "sicak": true
+    },
+    {
+      "text": "Amasya ve Tokat'ta söz kısadır: Mezar yanında ağaç kesen iflah olmaz.",
+      "prompt": "An axe stuck in a tree stump beside old graves at twilight, crows on bare branches",
+      "sis": 0.35
+    },
+    {
+      "text": "Muğla'daki Alevi Türkmen köylerinde mezarlık ağacının meyvesi bile yenmez.",
+      "prompt": "Ripe dark mulberries hanging over a low stone wall of a quiet village cemetery at dusk, nobody around",
+      "sis": 0.3
+    },
+    {
+      "text": "Kanıtlanan şu: Bu yasak Yozgat'tan Silifke'ye pek çok derlemede kayıtlı. Bir dal yüzünden çarpılan birine dair belge ise yok.",
+      "prompt": "An old Anatolian cemetery at sunrise, golden light through tall trees, a small village with a crescent-topped minaret below",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen o mezarlığın dutunu yer miydin? Dosya hâlâ açık. Bunu mezarlıktan kestirme yapan arkadaşına gönder.",
+      "prompt": "A narrow dirt shortcut path running through a dark cemetery at night, a lone figure seen from behind with a flashlight, fog",
+      "sis": 0.4
+    }
+  ],
+  "caption": "Mezarlıktan eve bir şey götürdün mü hiç? 🌳\n\nYozgat'tan Silifke'ye aynı yasak: mezarlıktan ne dal kesilir ne taş alınır. Sizin oralarda ne derler?\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#mezarlık",
+    "#batılinançlar",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

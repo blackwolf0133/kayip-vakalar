@@ -1,0 +1,65 @@
+{
+  "id": "084",
+  "slug": "carsamba_karisi",
+  "title": "Çarşamba Karısı",
+  "seed": 94205,
+  "kanca_yazi": "Çarşamba günü evleri kim geziyor?",
+  "scenes": [
+    {
+      "text": "Çarşamba günü kapını kim yokluyor? Haftada yalnızca bir gün dolaşabilen biri.",
+      "prompt": "A dark wooden door of an old stone house with a faint shadow passing behind its frosted window, late afternoon gloom, empty street",
+      "yer": "Edirne, Türkiye · Çarşamba",
+      "sis": 0.35
+    },
+    {
+      "text": "Türk halk inancında adı Çarşamba karısı. Kimi kaynakta Çarşamba cadısı.",
+      "prompt": "A narrow cobbled street of old wooden Ottoman houses at dusk, a hunched dark silhouette far down the street",
+      "sis": 0.4
+    },
+    {
+      "text": "Halkbilimci Ayşe Duvarcı onu şöyle tarif eder: Çarşamba günleri ortaya çıkan, dişi, korkunç görünüşlü bir varlık.",
+      "prompt": "An old folklore book open on a wooden table by candlelight, no readable text, a long shadow falling across the pages",
+      "sis": 0.2,
+      "sicak": true
+    },
+    {
+      "text": "Dolaşma hakkı tek günle sınırlıdır. Bu yüzden her yeri çabucak gezer.",
+      "prompt": "A blurred dark shape rushing past rooftops of an old town under a stormy sky, leaves swirling in the wind",
+      "sis": 0.4
+    },
+    {
+      "text": "Reşad Ekrem Koçu'ya göre halk ağzında saçı başı dağınık, yırtık giysili, büyücü bir kadındır.",
+      "prompt": "A tall thin silhouette with long tangled hair and torn clothes standing far away at the end of a misty lane, face hidden in darkness",
+      "sis": 0.45
+    },
+    {
+      "text": "Edirne'de derlenen anlatıya göre o gün evlere girer. Bu yüzden çarşamba büyük temizlik yapılmaz, çamaşır yıkanmaz.",
+      "prompt": "A copper washing basin and wet laundry left untouched in a dim courtyard of an old house, a door ajar behind",
+      "sis": 0.3
+    },
+    {
+      "text": "Bir kayda göre çarşamba gecesi işe başlayan onu kızdırır, o eve kötülük dokunur.",
+      "prompt": "A spinning wheel and unfinished yarn in a dark room at night, a single candle guttering, a shadow on the wall",
+      "sis": 0.35,
+      "sicak": true
+    },
+    {
+      "text": "Kanıtlanan şu: Çarşamba karısı halk inancı derlemelerinde kayıtlı. Tire ve Ödemiş'te 'Çarşamba karısı gibi gezip durma' sözü derlenmiş.",
+      "prompt": "Old Aegean town rooftops at dawn, soft light, a quiet street with a crescent-topped minaret in the distance",
+      "sis": 0.15
+    },
+    {
+      "text": "Sen bu çarşamba çamaşır makinesini çalıştırır mısın? Dosya hâlâ açık. Bunu her çarşamba temizlik yapan birine gönder.",
+      "prompt": "A modern washing machine glowing in a dark apartment bathroom at night, the round glass door reflecting a faint figure behind the viewer",
+      "sis": 0.3
+    }
+  ],
+  "caption": "Çarşamba günü evleri kim geziyor? 🧹\n\nHalk inancında haftada tek gün dolaşan bir varlık var: Çarşamba karısı. Sizin evde çarşamba çamaşır yıkanır mıydı?\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#çarşambakarısı",
+    "#halkinanışları",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "082",
+  "slug": "satilmis",
+  "title": "Satılmış Çocuk",
+  "seed": 94203,
+  "kanca_yazi": "Anne bebeğini neden sattı?",
+  "scenes": [
+    {
+      "text": "Bir anne kendi bebeğini neden yirmi beş kuruşa satar?",
+      "prompt": "A swaddled baby in an old wooden cradle in a dark village room, a woman's hands from behind holding a few old coins over it, oil lamp light",
+      "yer": "Samsun, Türkiye · Anlatı",
+      "sis": 0.3,
+      "sicak": true
+    },
+    {
+      "text": "Samsun'da derlenen bir anlatıda yaşlı bir kadın anlatır: Beni de satmışlar, yirmi beş kuruşa.",
+      "prompt": "An elderly village woman in a headscarf seen from behind sitting by a hearth, firelight, old copper pots on shelves",
+      "sis": 0.2,
+      "sicak": true
+    },
+    {
+      "text": "Çünkü bazı evlerde çocuklar yaşamazdı. Doğan bebekler bir bir toprağa verilirdi.",
+      "prompt": "Several tiny simple grave mounds in a hillside village cemetery under a grey sky, a lone mother's silhouette far away",
+      "sis": 0.4
+    },
+    {
+      "text": "Halk arasında inanılırdı ki kötü bir güç o evin çocuklarının peşindedir.",
+      "prompt": "A dark shadow stretching over an empty cradle in a stone house at night, moonlight through a small window, no clear figure",
+      "sis": 0.45
+    },
+    {
+      "text": "Çare onu kandırmaktı. Amasya Taşova'da ebe, bebeği para karşılığında babasına satardı.",
+      "prompt": "A midwife's silhouette handing a swaddled baby to a man's silhouette in a doorway at dawn, an Anatolian village behind",
+      "sis": 0.25
+    },
+    {
+      "text": "Böylece bebek o evin değil, başkasının sanılırdı. Adı da konurdu: Satılmış. Kızsa Satı.",
+      "prompt": "A baby's small embroidered cap hanging on a nail beside a dark wooden door, candlelight",
+      "sis": 0.2,
+      "sicak": true
+    },
+    {
+      "text": "Ya da ölüm uzak dursun diye: Yaşar, Dursun, Durmuş. Harput'ta hasta çocuğun adı bile değiştirilirdi, ölüm onu tanımasın diye.",
+      "prompt": "A child's silhouette standing at the end of a narrow stone alley in an old town at dusk, a tall dark shadow waiting at the other end",
+      "sis": 0.4
+    },
+    {
+      "text": "Kanıtlanan şu: Bu adlar Samsun'dan Silifke'ye derlemelerde kayıtlı. TDV İslam Ansiklopedisi onları bir uğur dileği sayar. Asıl düşman ise yüksek bebek ölümleriydi.",
+      "prompt": "A sunlit Anatolian village courtyard at morning, children's small shoes lined up by a doorstep, a crescent-topped minaret in the distance",
+      "sis": 0.15
+    },
+    {
+      "text": "Senin ailende bir Dursun ya da Satılmış var mı? Dosya hâlâ açık. Bunu adı Yaşar olan birine gönder.",
+      "prompt": "An old wooden cradle rocking slowly by itself in an empty dim room, a curtain moving in the night wind",
+      "sis": 0.35
+    }
+  ],
+  "caption": "Bir anne bebeğini neden satardı? 👶\n\nAnadolu'da çocukları yaşamayan aileler bebeği satar, adını Satılmış, Yaşar, Dursun koyardı. Sizin ailede var mı?\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#anadolu",
+    "#halkinanışları",
+    "#isimler",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}

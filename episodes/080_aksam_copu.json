@@ -1,0 +1,67 @@
+{
+  "id": "080",
+  "slug": "aksam_copu",
+  "title": "Akşam Çöpü",
+  "seed": 94201,
+  "kanca_yazi": "Akşam çöpü neden dışarı atılmaz?",
+  "scenes": [
+    {
+      "text": "Hava karardıktan sonra çöpü neden dışarı atmazlar? Annen bunu sana hiç söyledi mi?",
+      "prompt": "A hand holding a small bundle of rubbish frozen at the half-open wooden door of an old Anatolian stone house at dusk, darkness outside, a dim oil lamp inside",
+      "yer": "Rize, Türkiye · Hava karardıktan sonra",
+      "sis": 0.35,
+      "sicak": true
+    },
+    {
+      "text": "Rize'de kural nettir: Hava karardıktan sonra evden dışarı hiçbir şey atılmaz. Özellikle su.",
+      "prompt": "A traditional wooden Black Sea village house on a misty green slope at night, one lit window, rain falling",
+      "sis": 0.4
+    },
+    {
+      "text": "Halk arasında inanılır ki karanlık çökünce cinler saçak altlarına sofra kurar.",
+      "prompt": "The dark space under the wide wooden eaves of an old house at night, faint flickering shapes like gathered shadows, a single candle glow, no clear figures",
+      "sis": 0.45,
+      "sicak": true
+    },
+    {
+      "text": "Bir derlemeye göre akşam ezanından sonra dışarı pis ya da sıcak su dökenin çarpılacağı söylenir.",
+      "prompt": "Steam rising from a copper bowl held at a dark doorway, a crescent-topped minaret silhouette far away under a deep blue evening sky",
+      "sis": 0.3
+    },
+    {
+      "text": "Yasak yalnız Karadeniz'de değil. Artvin'de, Gümüşhane'de, Kayseri'de akşam kapı önü bile süpürülmez.",
+      "prompt": "An old straw broom leaning against a stone doorstep of an Anatolian village house at twilight, long shadows, empty dirt street",
+      "sis": 0.3
+    },
+    {
+      "text": "Van Gölü çevresinde sebebi açıkça söylenir: Akşam süpürürsen üç harfliler musallat olur.",
+      "prompt": "A dark stone threshold of a village house near a vast lake at night, swirling dust in lantern light, a vague shadow beyond the doorway",
+      "sis": 0.45,
+      "sicak": true
+    },
+    {
+      "text": "Adana'da korku başkadır: Gece süpürürsen evin bereketi kapıdan çıkıp gider.",
+      "prompt": "Golden grains of wheat scattered across a dark doorstep and drifting out into the night wind, a dim lamp behind",
+      "sis": 0.25,
+      "sicak": true
+    },
+    {
+      "text": "Kanıtlanan şu: Bu yasak Samsun'dan Türkmenistan'a kadar derlemelerde kayıtlı. Belki asıl sebep basitti: Elektriksiz köyde gece kapı dışı tehlikeliydi.",
+      "prompt": "A remote Anatolian village at night with no electric lights, only a few oil lamps glowing in windows, a dark forest edge behind",
+      "sis": 0.3
+    },
+    {
+      "text": "Sen bu akşam çöpü dışarı çıkarır mısın? Dosya hâlâ açık. Bunu çöpü hep gece atan ev arkadaşına gönder.",
+      "prompt": "A modern apartment door slightly open onto a dark stairwell at night, a rubbish bag on the floor, a faint shadow on the wall",
+      "sis": 0.35
+    }
+  ],
+  "caption": "Akşam çöpü neden dışarı atılmaz? 🌙\n\nRize'den Van'a kadar aynı yasak: hava kararınca ne çöp atılır ne kapı önü süpürülür. Sizin evde de böyle miydi?\n\nHer gün yeni dosyalar için takip et 🗂️",
+  "hashtags": [
+    "#cinler",
+    "#batılinançlar",
+    "#anadoluinanışları",
+    "#korkuhikayeleri",
+    "#kayıpvakalar"
+  ]
+}
